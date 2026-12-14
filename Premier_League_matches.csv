@@ -1,0 +1,742 @@
+date,time,round,day,venue,result,goals_for,goals_against,opponent_team,expected_goals,expected_goals_against,possession_percentage,attendance_number,captain,formation,opp_formation,referee,total_shots_taken,shots_on_target,avg_distance_shots_meter,free_kicks,penalties,penalties_attempted,home_team,season
+18-10-21,20:00,Matchweek 8,Mon,Home,D,2,2,Crystal Palace,1.7,0.7,54,59475,Pierre-Emerick Aubameyang,4-1-4-1,4-2-3-1,Mike Dean,17,6,17.6,1,0,0,Arsenal,2022
+22-10-21,20:00,Matchweek 9,Fri,Home,W,3,1,Aston Villa,2.7,1.4,53,59496,Pierre-Emerick Aubameyang,4-2-3-1,3-4-1-2,Craig Pawson,21,8,17.3,1,0,1,Arsenal,2022
+30-10-21,12:30,Matchweek 10,Sat,Away,W,2,0,Leicester City,0.7,1.3,36,32209,Pierre-Emerick Aubameyang,4-4-1-1,3-4-1-2,Michael Oliver,9,5,16.7,0,0,0,Arsenal,2022
+07-11-21,14:00,Matchweek 11,Sun,Home,W,1,0,Watford,1.6,0.5,60,59833,Pierre-Emerick Aubameyang,4-4-1-1,4-1-4-1,Kevin Friend,13,5,21.1,1,0,1,Arsenal,2022
+02-12-21,20:15,Matchweek 14,Thu,Away,L,2,3,Manchester Utd,1.4,1.9,56,73123,Pierre-Emerick Aubameyang,4-4-1-1,4-2-3-1,Martin Atkinson,17,7,16.5,1,0,0,Arsenal,2022
+06-12-21,20:00,Matchweek 15,Mon,Away,L,1,2,Everton,1,0.9,63,38906,Alexandre Lacazette,4-2-3-1,4-4-1-1,Mike Dean,10,3,16.1,0,0,0,Arsenal,2022
+15-12-21,20:00,Matchweek 17,Wed,Home,W,2,0,West Ham,2.8,0.4,55,59777,Alexandre Lacazette,4-4-1-1,4-2-3-1,Anthony Taylor,20,7,19.6,2,0,1,Arsenal,2022
+18-12-21,17:30,Matchweek 18,Sat,Away,W,4,1,Leeds United,3.5,1.6,49,36166,Alexandre Lacazette,4-2-3-1,4-2-3-1,Andre Marriner,21,12,16.7,0,0,0,Arsenal,2022
+26-12-21,15:00,Matchweek 19,Sun,Away,W,5,0,Norwich City,2.5,0.1,64,26940,Alexandre Lacazette,4-2-3-1,4-2-3-1,Graham Scott,15,5,17.7,1,1,1,Arsenal,2022
+01-01-22,12:30,Matchweek 21,Sat,Home,L,1,2,Manchester City,0.8,2,29,59757,Alexandre Lacazette,4-2-3-1,4-2-3-1,Stuart Attwell,7,2,15.6,0,0,0,Arsenal,2022
+13-03-22,16:30,Matchweek 29,Sun,Home,W,2,0,Leicester City,2.4,0.4,46,60111,Alexandre Lacazette,4-2-3-1,4-2-3-1,Anthony Taylor,20,6,16.2,0,1,1,Arsenal,2022
+19-03-22,12:30,Matchweek 30,Sat,Away,W,1,0,Aston Villa,1.3,0.5,53,41956,Alexandre Lacazette,4-2-3-1,4-3-2-1,Andy Madley,10,3,19.5,0,0,0,Arsenal,2022
+04-04-22,20:00,Matchweek 31,Mon,Away,L,0,3,Crystal Palace,0.8,1.5,68,25149,Alexandre Lacazette,4-2-3-1,4-2-3-1,Paul Tierney,12,3,18.5,0,0,0,Arsenal,2022
+20-04-22,19:45,Matchweek 25,Wed,Away,W,4,2,Chelsea,2,0.7,33,32249,Martin Ødegaard,4-2-3-1,3-4-1-2,Jonathan Moss,13,3,19.5,0,1,1,Arsenal,2022
+23-04-22,12:30,Matchweek 34,Sat,Home,W,3,1,Manchester Utd,2.3,1.8,54,60223,Martin Ødegaard,4-2-3-1,4-2-3-1,Craig Pawson,13,6,19.3,1,1,1,Arsenal,2022
+01-05-22,16:30,Matchweek 35,Sun,Away,W,2,1,West Ham,0.9,0.5,43,59959,Martin Ødegaard,4-2-3-1,4-2-3-1,Mike Dean,13,7,19.3,0,0,0,Arsenal,2022
+08-05-22,14:00,Matchweek 36,Sun,Home,W,2,1,Leeds United,2,0.3,64,60108,Martin Ødegaard,4-2-3-1,4-2-3-1,Chris Kavanagh,19,9,14.3,2,0,0,Arsenal,2022
+19-10-24,17:30,Matchweek 8,Sat,Away,L,0,2,Bournemouth,0.7,1.8,51,11235,Gabriel Magalhães,4-2-3-1,4-2-3-1,Robert Jones,6,1,15.1,0,0,0,Arsenal,2025
+14-08-21,15:00,Matchweek 1,Sat,Away,L,2,3,Watford,1.2,1.2,62,20051,Tyrone Mings,4-2-3-1,4-1-4-1,Mike Dean,10,1,22.8,1,1,1,Aston Villa,2022
+28-08-21,15:00,Matchweek 3,Sat,Home,D,1,1,Brentford,0.7,0.9,46,42045,Ezri Konsa,4-1-4-1,3-4-1-2,Peter Bankes,7,5,13.8,0,0,0,Aston Villa,2022
+22-10-21,20:00,Matchweek 9,Fri,Away,L,1,3,Arsenal,1.4,2.7,47,59496,Tyrone Mings,3-4-1-2,4-2-3-1,Craig Pawson,10,4,17.2,1,0,0,Aston Villa,2022
+10-03-22,19:45,Matchweek 20,Thu,Away,W,3,0,Leeds United,1.5,0.2,49,36400,Tyrone Mings,4-3-1-2,4-2-3-1,Simon Hooper,15,9,19.6,1,0,0,Aston Villa,2022
+13-03-22,14:00,Matchweek 29,Sun,Away,L,1,2,West Ham,1.1,1.2,53,59957,Tyrone Mings,4-1-2-1-2,4-2-3-1,Jarred Gillett,13,7,14.9,1,0,0,Aston Villa,2022
+19-03-22,12:30,Matchweek 30,Sat,Home,L,0,1,Arsenal,0.5,1.3,47,41956,Tyrone Mings,4-3-2-1,4-2-3-1,Andy Madley,8,1,16.8,2,0,0,Aston Villa,2022
+23-04-22,15:00,Matchweek 34,Sat,Away,D,0,0,Leicester City,0.9,0.3,36,32185,Tyrone Mings,4-3-2-1,4-1-4-1,Andy Madley,11,3,17.9,0,0,0,Aston Villa,2022
+30-04-22,15:00,Matchweek 35,Sat,Home,W,2,0,Norwich City,1.8,0.5,45,40290,Tyrone Mings,4-1-4-1,4-2-3-1,John Brooks,21,6,15.7,0,0,0,Aston Villa,2022
+16-09-22,20:00,Matchweek 8,Fri,Home,W,1,0,Southampton,1.5,0.3,53,40758,John McGinn,4-3-2-1,4-2-3-1,Tony Harrington,11,3,20.7,1,0,0,Aston Villa,2023
+20-10-22,19:30,Matchweek 12,Thu,Away,L,0,3,Fulham,1.2,2.1,40,23508,John McGinn,4-3-2-1,4-2-3-1,Michael Oliver,12,6,15,0,0,0,Aston Villa,2023
+06-11-22,14:00,Matchweek 15,Sun,Home,W,3,1,Manchester Utd,0.6,0.5,42,42058,Emiliano Martínez,4-2-2-2,4-2-3-1,Anthony Taylor,6,4,22.7,1,0,0,Aston Villa,2023
+04-03-23,15:00,Matchweek 26,Sat,Home,W,1,0,Crystal Palace,1.2,0.2,58,41893,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,8,1,14.8,0,0,0,Aston Villa,2023
+12-03-23,14:00,Matchweek 27,Sun,Away,D,1,1,West Ham,1.5,2.1,59,62472,John McGinn,4-2-3-1,4-1-4-1,Chris Kavanagh,12,4,13.3,0,0,0,Aston Villa,2023
+18-03-23,15:00,Matchweek 28,Sat,Home,W,3,0,Bournemouth,3.5,1.3,56,41021,John McGinn,4-2-3-1,4-4-1-1,Robert Jones,20,9,13.9,0,0,0,Aston Villa,2023
+25-04-23,19:45,Matchweek 33,Tue,Home,W,1,0,Fulham,1,0.1,51,41046,John McGinn,4-2-3-1,4-2-3-1,Thomas Bramall,14,3,16.4,0,0,0,Aston Villa,2023
+30-04-23,14:00,Matchweek 34,Sun,Away,L,0,1,Manchester Utd,0.6,1.2,43,73592,John McGinn,4-2-3-1,4-1-4-1,Jarred Gillett,7,1,17.7,0,0,0,Aston Villa,2023
+20-08-23,14:00,Matchweek 2,Sun,Home,W,4,0,Everton,2.9,0.6,60,41694,John McGinn,4-2-3-1,4-1-4-1,Anthony Taylor,12,6,18.5,0,1,1,Aston Villa,2024
+16-09-23,15:00,Matchweek 5,Sat,Home,W,3,1,Crystal Palace,3,1.2,66,40809,John McGinn,4-2-3-1,4-4-1-1,Darren England,15,4,16.2,0,1,1,Aston Villa,2024
+24-09-23,14:00,Matchweek 6,Sun,Away,W,1,0,Chelsea,1,1.3,47,39700,John McGinn,4-2-3-1,4-2-3-1,Jarred Gillett,15,7,18.2,1,0,0,Aston Villa,2024
+30-09-23,12:30,Matchweek 7,Sat,Home,W,6,1,Brighton,1.6,1.7,39,40636,John McGinn,4-2-3-1,4-2-3-1,Andy Madley,19,9,17.9,1,0,0,Aston Villa,2024
+12-11-23,14:00,Matchweek 12,Sun,Home,W,3,1,Fulham,3,0.9,51,41608,John McGinn,4-2-2-2,4-2-3-1,Simon Hooper,12,6,13.5,0,0,0,Aston Villa,2024
+06-12-23,20:15,Matchweek 15,Wed,Home,W,1,0,Manchester City,2.3,0.6,46,41421,John McGinn,4-4-1-1,3-2-4-1,John Brooks,22,7,18.9,0,0,0,Aston Villa,2024
+26-12-23,20:00,Matchweek 19,Tue,Away,L,2,3,Manchester Utd,1.7,1.1,54,73574,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,10,3,14.6,1,0,0,Aston Villa,2024
+11-02-24,16:30,Matchweek 24,Sun,Home,L,1,2,Manchester Utd,2.4,1.8,56,42185,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,23,9,16.7,1,0,0,Aston Villa,2024
+17-02-24,15:00,Matchweek 25,Sat,Away,W,2,1,Fulham,1.5,1.5,48,24401,John McGinn,4-2-3-1,4-2-3-1,Lewis Smith,12,3,16.8,1,0,0,Aston Villa,2024
+24-02-24,15:00,Matchweek 26,Sat,Home,W,4,2,Nott'ham Forest,3.6,2.6,58,42131,John McGinn,4-2-3-1,4-2-3-1,Samuel Barrott,16,6,14.3,2,0,0,Aston Villa,2024
+03-04-24,20:15,Matchweek 31,Wed,Away,L,1,4,Manchester City,0.8,3.4,33,53422,Douglas Luiz,4-2-3-1,4-2-3-1,Darren England,8,3,12.4,0,0,0,Aston Villa,2024
+21-04-24,15:00,Matchweek 34,Sun,Home,W,3,1,Bournemouth,2.4,1.8,56,42189,John McGinn,4-2-3-1,4-2-3-1,Tim Robinson,15,5,14.8,0,0,0,Aston Villa,2024
+27-04-24,20:00,Matchweek 35,Sat,Home,D,2,2,Chelsea,1.1,1.6,29,42354,John McGinn,4-4-1-1,4-2-3-1,Craig Pawson,9,4,15,0,0,0,Aston Villa,2024
+05-05-24,14:00,Matchweek 36,Sun,Away,L,0,1,Brighton,0.1,2.5,48,31596,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,2,1,23.2,0,0,0,Aston Villa,2024
+17-08-24,17:30,Matchweek 1,Sat,Away,W,2,1,West Ham,2,2.3,48,62463,John McGinn,4-2-3-1,4-1-4-1,Tony Harrington,15,3,15.2,0,0,0,Aston Villa,2025
+14-09-24,17:30,Matchweek 4,Sat,Home,W,3,2,Everton,2.1,0.9,72,41573,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,17,7,14,0,0,0,Aston Villa,2025
+21-09-24,15:00,Matchweek 5,Sat,Home,W,3,1,Wolves,1.7,0.5,53,39978,John McGinn,4-2-3-1,4-1-4-1,Tim Robinson,9,3,13.7,1,0,0,Aston Villa,2025
+29-09-24,14:00,Matchweek 6,Sun,Away,D,2,2,Ipswich Town,0.8,1.2,56,29943,Emiliano Martínez,4-2-3-1,4-2-3-1,Stuart Attwell,7,3,19,1,0,0,Aston Villa,2025
+06-10-24,14:00,Matchweek 7,Sun,Home,D,0,0,Manchester Utd,0.5,0.6,53,42682,Emiliano Martínez,4-2-3-1,4-2-3-1,Robert Jones,11,1,20.3,1,0,0,Aston Villa,2025
+19-10-24,15:00,Matchweek 8,Sat,Away,W,3,1,Fulham,1.6,1.8,48,26743,Emiliano Martínez,4-2-3-1,4-2-3-1,Darren England,14,5,15.1,1,0,0,Aston Villa,2025
+26-10-24,15:00,Matchweek 9,Sat,Home,D,1,1,Bournemouth,1.8,0.3,57,42165,John McGinn,4-4-1-1,4-2-3-1,Chris Kavanagh,18,8,15.1,0,0,0,Aston Villa,2025
+09-11-24,20:00,Matchweek 11,Sat,Away,L,0,2,Liverpool,1.2,2,38,60292,Emiliano Martínez,4-2-3-1,4-2-3-1,David Coote,12,2,11.6,0,0,0,Aston Villa,2025
+01-12-24,13:30,Matchweek 13,Sun,Away,L,0,3,Chelsea,1.2,1.6,36,40853,John McGinn,4-2-3-1,4-2-3-1,Stuart Attwell,10,3,13.4,0,0,0,Aston Villa,2025
+14-12-24,17:30,Matchweek 16,Sat,Away,L,1,2,Nott'ham Forest,0.4,1.7,50,30117,John McGinn,4-2-3-1,4-2-3-1,Samuel Barrott,8,2,15.6,0,0,0,Aston Villa,2025
+21-12-24,12:30,Matchweek 17,Sat,Home,W,2,1,Manchester City,1.6,1,44,42345,John McGinn,4-2-3-1,4-2-3-1,Peter Bankes,11,6,13.9,0,0,0,Aston Villa,2025
+30-12-24,19:45,Matchweek 19,Mon,Home,D,2,2,Brighton,1.8,1.1,59,41414,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,19,3,17.9,0,1,1,Aston Villa,2025
+04-01-25,15:00,Matchweek 20,Sat,Home,W,2,1,Leicester City,1.4,0.4,60,42386,John McGinn,4-2-3-1,4-2-3-1,Jarred Gillett,13,5,15.9,0,0,0,Aston Villa,2025
+15-01-25,19:30,Matchweek 21,Wed,Away,W,1,0,Everton,1.2,1.1,50,39085,Emiliano Martínez,4-2-3-1,4-2-3-1,Samuel Barrott,11,3,20.5,1,0,0,Aston Villa,2025
+15-02-25,15:00,Matchweek 25,Sat,Home,D,1,1,Ipswich Town,2.4,0.4,75,42510,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,25,6,18.6,2,0,0,Aston Villa,2025
+19-02-25,19:30,Matchweek 29,Wed,Home,D,2,2,Liverpool,0.6,2.5,52,41910,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,9,3,18,0,0,0,Aston Villa,2025
+22-02-25,17:30,Matchweek 26,Sat,Home,W,2,1,Chelsea,2.3,2.3,52,42423,John McGinn,4-2-3-1,4-2-3-1,Michael Oliver,12,6,13.2,0,0,0,Aston Villa,2025
+08-03-25,17:30,Matchweek 28,Sat,Away,W,1,0,Brentford,1.3,0.8,41,17171,John McGinn,4-2-3-1,4-2-3-1,Jarred Gillett,12,4,16.9,1,0,0,Aston Villa,2025
+02-04-25,19:45,Matchweek 30,Wed,Away,W,3,0,Brighton,1.2,0.9,44,27895,John McGinn,4-2-3-1,4-2-3-1,Stuart Attwell,8,5,14.1,0,0,0,Aston Villa,2025
+05-04-25,17:30,Matchweek 31,Sat,Home,W,2,1,Nott'ham Forest,3,1.5,52,42743,Emiliano Martínez,4-2-3-1,3-4-1-2,Simon Hooper,17,8,16.4,1,0,0,Aston Villa,2025
+22-04-25,20:00,Matchweek 34,Tue,Away,L,1,2,Manchester City,1.8,1.3,39,51834,Emiliano Martínez,4-2-3-1,4-1-4-1,Craig Pawson,6,2,16.2,0,1,1,Aston Villa,2025
+03-05-25,12:30,Matchweek 35,Sat,Home,W,1,0,Fulham,1,0.9,52,42515,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,10,3,15.8,0,0,0,Aston Villa,2025
+10-05-25,17:30,Matchweek 36,Sat,Away,W,1,0,Bournemouth,1,0.8,34,11187,Emiliano Martínez,4-2-3-1,4-2-3-1,Stuart Attwell,6,3,14.9,0,0,0,Aston Villa,2025
+16-05-25,19:30,Matchweek 37,Fri,Home,W,2,0,Tottenham,1.4,0.5,67,42239,John McGinn,4-2-3-1,4-2-3-1,Peter Bankes,18,7,17.2,0,0,0,Aston Villa,2025
+15-10-22,15:00,Matchweek 11,Sat,Away,D,2,2,Fulham,1,2.1,31,22541,Adam Smith,4-2-3-1,4-2-3-1,Graham Scott,10,6,13,0,0,0,Bournemouth,2023
+24-10-22,20:00,Matchweek 13,Mon,Away,L,0,2,West Ham,0.4,1.9,45,62447,Adam Smith,4-2-3-1,4-2-3-1,David Coote,5,3,13.6,0,0,0,Bournemouth,2023
+18-02-23,15:00,Matchweek 24,Sat,Away,W,1,0,Wolves,1.1,1.3,32,31222,Neto,4-2-3-1,4-2-3-1,Michael Salisbury,5,1,14,0,0,0,Bournemouth,2023
+18-03-23,15:00,Matchweek 28,Sat,Away,L,0,3,Aston Villa,1.3,3.5,44,41021,Neto,4-4-1-1,4-2-3-1,Robert Jones,10,3,12.6,1,0,0,Bournemouth,2023
+01-04-23,15:00,Matchweek 29,Sat,Home,W,2,1,Fulham,2.6,0.8,43,10305,Neto,4-4-1-1,4-2-3-1,Peter Bankes,12,6,12.5,0,0,0,Bournemouth,2023
+04-04-23,19:45,Matchweek 7,Tue,Home,L,0,2,Brighton,1.7,2.7,37,10266,Neto,4-4-1-1,4-2-3-1,Darren Bond,14,3,15.8,0,0,0,Bournemouth,2023
+08-04-23,15:00,Matchweek 30,Sat,Away,W,1,0,Leicester City,1.9,0.6,49,32094,Neto,4-2-3-1,4-2-3-1,David Coote,19,7,14.7,1,0,0,Bournemouth,2023
+13-05-23,15:00,Matchweek 36,Sat,Away,L,0,2,Crystal Palace,0.3,1.5,41,25034,Neto,4-2-3-1,4-2-3-1,Michael Salisbury,5,0,19.4,1,0,0,Bournemouth,2023
+20-05-23,15:00,Matchweek 37,Sat,Home,L,0,1,Manchester Utd,1,1.4,41,10240,Neto,4-2-3-1,4-2-3-1,Chris Kavanagh,10,4,16.2,1,0,0,Bournemouth,2023
+12-08-23,15:00,Matchweek 1,Sat,Home,D,1,1,West Ham,1.3,1.1,62,11245,Neto,4-2-3-1,4-2-3-1,Peter Bankes,14,5,20.7,1,0,0,Bournemouth,2024
+26-08-23,12:30,Matchweek 3,Sat,Home,L,0,2,Tottenham,0.7,2.1,44,10567,Neto,4-2-3-1,4-2-3-1,Tim Robinson,11,3,17.8,0,0,0,Bournemouth,2024
+17-09-23,14:00,Matchweek 5,Sun,Home,D,0,0,Chelsea,1,1.8,36,10421,Neto,4-2-3-1,4-2-3-1,David Coote,13,4,16.7,1,0,0,Bournemouth,2024
+24-09-23,14:00,Matchweek 6,Sun,Away,L,1,3,Brighton,1.1,1.9,39,31617,Neto,4-2-3-1,4-2-3-1,John Brooks,12,3,17.6,1,0,0,Bournemouth,2024
+07-10-23,15:00,Matchweek 8,Sat,Away,L,0,3,Everton,0.7,2.4,52,38815,Neto,4-2-3-1,4-4-1-1,David Coote,11,3,16.2,0,0,0,Bournemouth,2024
+06-12-23,19:30,Matchweek 15,Wed,Away,W,2,0,Crystal Palace,1.8,1,41,25078,Neto,4-2-3-1,4-2-3-1,Craig Pawson,11,4,11.5,0,0,0,Bournemouth,2024
+09-12-23,15:00,Matchweek 16,Sat,Away,W,3,0,Manchester Utd,1.5,1.1,32,73427,Neto,4-2-3-1,4-2-3-1,Peter Bankes,10,4,12.7,0,0,0,Bournemouth,2024
+23-12-23,15:00,Matchweek 18,Sat,Away,W,3,2,Nott'ham Forest,1.6,1,66,29188,Neto,4-2-3-1,4-2-3-1,Robert Jones,18,6,15.9,1,0,0,Bournemouth,2024
+26-12-23,15:00,Matchweek 19,Tue,Home,W,3,0,Fulham,1.8,0.3,43,11099,Neto,4-2-3-1,4-2-3-1,Tim Robinson,15,3,18.5,0,1,1,Bournemouth,2024
+01-02-24,19:30,Matchweek 22,Thu,Away,D,1,1,West Ham,1.2,1.4,52,62478,Neto,4-2-3-1,4-3-2-1,Tim Robinson,9,4,17.2,0,0,0,Bournemouth,2024
+04-02-24,14:00,Matchweek 23,Sun,Home,D,1,1,Nott'ham Forest,1.3,0.5,45,11200,Neto,4-2-3-1,4-2-3-1,Rebecca Welch,9,1,16.7,1,0,0,Bournemouth,2024
+10-02-24,15:00,Matchweek 24,Sat,Away,L,1,3,Fulham,1.8,1.6,51,24271,Neto,4-2-3-1,4-2-3-1,Darren England,25,4,16.7,1,0,0,Bournemouth,2024
+24-02-24,17:30,Matchweek 26,Sat,Home,L,0,1,Manchester City,0.9,1.6,38,11184,Neto,4-2-3-1,3-2-4-1,Jarred Gillett,13,4,17.1,0,0,0,Bournemouth,2024
+30-03-24,15:00,Matchweek 30,Sat,Home,W,2,1,Everton,1.3,1,48,11207,Neto,4-2-3-1,4-4-1-1,Samuel Barrott,11,4,15.6,1,0,0,Bournemouth,2024
+13-04-24,17:30,Matchweek 33,Sat,Home,D,2,2,Manchester Utd,1.6,1.2,43,11229,Neto,4-2-3-1,4-2-3-1,Tony Harrington,20,5,16.8,1,0,0,Bournemouth,2024
+21-04-24,15:00,Matchweek 34,Sun,Away,L,1,3,Aston Villa,1.8,2.4,44,42189,Neto,4-2-3-1,4-2-3-1,Tim Robinson,13,4,16.4,0,1,1,Bournemouth,2024
+24-04-24,19:45,Matchweek 29,Wed,Away,W,1,0,Wolves,1.9,0.5,37,25541,Adam Smith,4-2-3-1,4-1-4-1,Stuart Attwell,21,6,16.7,0,0,0,Bournemouth,2024
+19-05-24,16:00,Matchweek 38,Sun,Away,L,1,2,Chelsea,2.2,1.1,39,39724,Neto,4-2-3-1,4-2-3-1,Anthony Taylor,22,5,16.8,0,0,0,Bournemouth,2024
+17-08-24,15:00,Matchweek 1,Sat,Away,D,1,1,Nott'ham Forest,1.2,1.3,47,29763,Neto,4-2-3-1,4-2-3-1,Michael Oliver,13,4,19.6,1,0,0,Bournemouth,2025
+31-08-24,15:00,Matchweek 3,Sat,Away,W,3,2,Everton,2.4,1.8,53,38805,Lewis Cook,4-2-3-1,4-2-3-1,Stuart Attwell,17,7,14.9,0,0,0,Bournemouth,2025
+14-09-24,20:00,Matchweek 4,Sat,Home,L,0,1,Chelsea,1.7,0.8,34,11235,Adam Smith,4-2-3-1,4-2-3-1,Anthony Taylor,18,6,22.4,0,0,1,Bournemouth,2025
+21-09-24,15:00,Matchweek 5,Sat,Away,L,0,3,Liverpool,1.1,2,42,60347,Lewis Cook,4-2-3-1,4-2-3-1,Tony Harrington,19,6,18.7,1,0,0,Bournemouth,2025
+30-09-24,20:00,Matchweek 6,Mon,Home,W,3,1,Southampton,1.3,0.6,40,11243,Adam Smith,4-2-3-1,4-2-3-1,Michael Oliver,14,6,18.8,0,0,0,Bournemouth,2025
+05-10-24,15:00,Matchweek 7,Sat,Away,L,0,1,Leicester City,2.1,0.8,55,31706,Adam Smith,4-2-3-1,4-2-3-1,Darren Bond,19,2,14.3,0,0,0,Bournemouth,2025
+19-10-24,17:30,Matchweek 8,Sat,Home,W,2,0,Arsenal,1.8,0.7,49,11235,Lewis Cook,4-2-3-1,4-2-3-1,Robert Jones,12,3,18.9,0,1,1,Bournemouth,2025
+26-10-24,15:00,Matchweek 9,Sat,Away,D,1,1,Aston Villa,0.3,1.8,43,42165,Lewis Cook,4-2-3-1,4-4-1-1,Chris Kavanagh,10,3,21.6,0,0,0,Bournemouth,2025
+02-11-24,15:00,Matchweek 10,Sat,Home,W,2,1,Manchester City,2,1.6,36,11231,Adam Smith,4-2-3-1,4-1-4-1,Michael Oliver,12,6,16,0,0,0,Bournemouth,2025
+23-11-24,15:00,Matchweek 12,Sat,Home,L,1,2,Brighton,1.6,0.9,55,11196,Adam Smith,4-2-3-1,4-2-3-1,Stuart Attwell,19,5,15.5,0,0,0,Bournemouth,2025
+30-11-24,15:00,Matchweek 13,Sat,Away,W,4,2,Wolves,3.3,0.5,40,26685,Adam Smith,4-2-3-1,4-2-3-1,Peter Bankes,9,5,21.4,0,3,3,Bournemouth,2025
+08-12-24,14:00,Matchweek 15,Sun,Away,W,2,1,Ipswich Town,3.2,1.3,56,29180,Adam Smith,4-2-3-1,4-2-3-1,Michael Salisbury,22,6,16.4,0,0,0,Bournemouth,2025
+16-12-24,20:00,Matchweek 16,Mon,Home,D,1,1,West Ham,1.9,2.1,52,11204,Adam Smith,4-2-3-1,4-1-4-1,Chris Kavanagh,29,9,18.3,1,0,0,Bournemouth,2025
+04-01-25,15:00,Matchweek 20,Sat,Home,W,1,0,Everton,1.8,0.7,58,11223,Lewis Cook,4-2-3-1,4-2-3-1,John Brooks,19,8,14.8,0,0,0,Bournemouth,2025
+14-01-25,19:30,Matchweek 21,Tue,Away,D,2,2,Chelsea,1.2,2.5,43,39092,Lewis Cook,4-2-3-1,4-2-3-1,Robert Jones,6,2,18.6,0,1,1,Bournemouth,2025
+25-01-25,15:00,Matchweek 23,Sat,Home,W,5,0,Nott'ham Forest,1.7,1,50,11228,Lewis Cook,4-2-3-1,4-2-3-1,Craig Pawson,16,10,16.3,1,0,0,Bournemouth,2025
+01-02-25,15:00,Matchweek 24,Sat,Home,L,0,2,Liverpool,1.6,2.5,49,11239,Lewis Cook,4-2-3-1,4-2-3-1,Darren England,14,3,17.4,0,0,0,Bournemouth,2025
+15-02-25,15:00,Matchweek 25,Sat,Away,W,3,1,Southampton,1.2,0.8,56,31037,Lewis Cook,4-2-3-1,3-4-1-2,Jarred Gillett,14,7,16.7,0,0,0,Bournemouth,2025
+25-02-25,19:30,Matchweek 27,Tue,Away,L,1,2,Brighton,1.5,2.4,56,31138,Lewis Cook,4-2-3-1,4-2-3-1,Michael Oliver,19,5,16.9,0,0,0,Bournemouth,2025
+15-03-25,17:30,Matchweek 29,Sat,Home,L,1,2,Brentford,1.6,0.8,58,11180,Lewis Cook,4-2-3-1,4-2-3-1,Craig Pawson,17,5,16.6,0,0,0,Bournemouth,2025
+02-04-25,19:45,Matchweek 30,Wed,Home,L,1,2,Ipswich Town,1.8,1.2,63,11192,Adam Smith,4-2-3-1,4-2-3-1,Robert Jones,24,6,19.3,0,0,0,Bournemouth,2025
+05-04-25,15:00,Matchweek 31,Sat,Away,D,2,2,West Ham,2.1,0.7,44,62459,Adam Smith,4-2-3-1,4-2-3-1,Tim Robinson,11,4,14.1,0,0,0,Bournemouth,2025
+14-04-25,20:00,Matchweek 32,Mon,Home,W,1,0,Fulham,1.4,1,41,11195,Adam Smith,4-2-3-1,4-2-3-1,Michael Oliver,12,3,15.6,0,0,0,Bournemouth,2025
+10-05-25,17:30,Matchweek 36,Sat,Home,L,0,1,Aston Villa,0.8,1,66,11187,Adam Smith,4-2-3-1,4-2-3-1,Stuart Attwell,10,4,15.6,0,0,0,Bournemouth,2025
+20-05-25,20:00,Matchweek 37,Tue,Away,L,1,3,Manchester City,1.1,1.5,43,52487,Lewis Cook,4-2-3-1,4-2-3-1,Thomas Bramall,8,2,14.8,0,0,0,Bournemouth,2025
+25-05-25,16:00,Matchweek 38,Sun,Home,W,2,0,Leicester City,1.6,0.3,63,11238,Adam Smith,4-2-3-1,4-2-3-1,Lewis Smith,20,7,17.5,1,0,0,Bournemouth,2025
+28-08-21,15:00,Matchweek 3,Sat,Away,D,1,1,Aston Villa,0.9,0.7,54,42045,Pontus Jansson,3-4-1-2,4-1-4-1,Peter Bankes,9,2,15.6,0,0,0,Brentford,2022
+05-10-24,15:00,Matchweek 7,Sat,Home,W,5,3,Wolves,4.2,1,44,16960,Christian Nørgaard,4-2-3-1,4-1-4-1,Andy Madley,18,11,13,1,1,1,Brentford,2025
+19-10-24,15:00,Matchweek 8,Sat,Away,L,1,2,Manchester Utd,0.9,1.3,50,73738,Christian Nørgaard,4-2-3-1,4-2-3-1,Samuel Barrott,8,2,17.9,1,0,0,Brentford,2025
+26-10-24,15:00,Matchweek 9,Sat,Home,W,4,3,Ipswich Town,4,1.3,65,17109,Christian Nørgaard,4-2-3-1,4-2-3-1,Lewis Smith,19,8,16,1,1,1,Brentford,2025
+04-11-24,20:00,Matchweek 10,Mon,Away,L,1,2,Fulham,0.6,1.3,32,24931,Christian Nørgaard,4-2-3-1,4-2-3-1,Stuart Attwell,5,2,18,0,0,0,Brentford,2025
+27-12-24,19:30,Matchweek 18,Fri,Away,D,0,0,Brighton,1.1,1.3,43,31548,Christian Nørgaard,4-2-3-1,4-2-3-1,Andy Madley,8,3,14.1,0,0,0,Brentford,2025
+18-01-25,15:00,Matchweek 22,Sat,Home,L,0,2,Liverpool,0.7,3.4,40,17215,Christian Nørgaard,4-2-3-1,4-2-3-1,Andy Madley,11,6,14.7,0,0,0,Brentford,2025
+02-02-25,14:00,Matchweek 24,Sun,Home,L,0,2,Tottenham,2.1,0.8,54,17154,Christian Nørgaard,4-2-3-1,4-2-3-1,Jarred Gillett,20,3,15.6,1,0,0,Brentford,2025
+15-02-25,15:00,Matchweek 25,Sat,Away,W,1,0,West Ham,1.6,0.8,42,62415,Christian Nørgaard,4-2-3-1,4-2-3-1,Darren England,14,5,16.3,1,0,0,Brentford,2025
+21-02-25,20:00,Matchweek 26,Fri,Away,W,4,0,Leicester City,1.5,0.5,52,31077,Christian Nørgaard,4-2-3-1,4-2-3-1,Tony Harrington,14,6,12.1,0,0,0,Brentford,2025
+26-02-25,19:30,Matchweek 27,Wed,Home,D,1,1,Everton,1.4,1.5,52,17082,Vitaly Janelt,4-2-3-1,4-2-3-1,Simon Hooper,12,3,14.8,0,0,0,Brentford,2025
+08-03-25,17:30,Matchweek 28,Sat,Home,L,0,1,Aston Villa,0.8,1.3,59,17171,Christian Nørgaard,4-2-3-1,4-2-3-1,Jarred Gillett,13,3,17,0,0,0,Brentford,2025
+15-03-25,17:30,Matchweek 29,Sat,Away,W,2,1,Bournemouth,0.8,1.6,42,11180,Christian Nørgaard,4-2-3-1,4-2-3-1,Craig Pawson,10,4,14.3,1,0,0,Brentford,2025
+06-04-25,14:00,Matchweek 31,Sun,Home,D,0,0,Chelsea,1.1,1.2,42,17183,Christian Nørgaard,4-2-3-1,4-2-3-1,Michael Oliver,9,2,14.2,1,0,0,Brentford,2025
+19-04-25,15:00,Matchweek 33,Sat,Home,W,4,2,Brighton,2.1,1.4,47,17083,Christian Nørgaard,4-2-3-1,4-2-3-1,Tim Robinson,16,8,12.3,0,0,0,Brentford,2025
+01-05-25,19:30,Matchweek 34,Thu,Away,W,2,0,Nott'ham Forest,1.3,0.9,45,29040,Christian Nørgaard,4-2-3-1,4-2-3-1,Darren England,11,3,13.9,0,0,0,Brentford,2025
+10-05-25,15:00,Matchweek 36,Sat,Away,W,1,0,Ipswich Town,1.4,0.9,51,29511,Christian Nørgaard,4-2-3-1,4-2-3-1,Samuel Barrott,15,5,14.8,0,0,0,Brentford,2025
+18-05-25,15:00,Matchweek 37,Sun,Home,L,2,3,Fulham,2.5,1,51,17136,Christian Nørgaard,4-2-3-1,4-2-3-1,Jarred Gillett,10,4,11.1,0,0,1,Brentford,2025
+21-08-21,17:30,Matchweek 2,Sat,Home,W,2,0,Watford,1.3,0.5,56,29485,Lewis Dunk,4-4-1-1,4-1-4-1,Anthony Taylor,13,3,16.9,0,0,0,Brighton And Hove Albion,2022
+27-11-21,17:30,Matchweek 13,Sat,Home,D,0,0,Leeds United,2.1,0.6,57,31166,Lewis Dunk,4-2-3-1,4-2-3-1,Craig Pawson,20,4,16.6,0,0,0,Brighton And Hove Albion,2022
+01-12-21,19:30,Matchweek 14,Wed,Away,D,1,1,West Ham,1.3,1.3,65,59626,Lewis Dunk,4-2-3-1,4-2-3-1,Chris Kavanagh,9,3,16,1,0,0,Brighton And Hove Albion,2022
+18-01-22,20:00,Matchweek 24,Tue,Home,D,1,1,Chelsea,0.7,0.7,44,30880,Adam Webster,4-1-4-1,4-2-2-2,Kevin Friend,10,2,16.2,0,0,0,Brighton And Hove Albion,2022
+23-01-22,14:00,Matchweek 23,Sun,Away,D,1,1,Leicester City,1.1,1.4,56,31231,Adam Webster,4-1-2-1-2,4-2-3-1,Martin Atkinson,14,4,17.9,0,0,0,Brighton And Hove Albion,2022
+15-02-22,20:15,Matchweek 18,Tue,Away,L,0,2,Manchester Utd,0.7,1.7,50,73012,Lewis Dunk,4-1-2-1-2,4-2-3-1,Peter Bankes,10,3,18.9,0,0,0,Brighton And Hove Albion,2022
+02-04-22,15:00,Matchweek 31,Sat,Home,D,0,0,Norwich City,2.8,0.4,63,31245,Lewis Dunk,3-4-1-2,4-1-2-1-2,Simon Hooper,30,4,18.7,1,0,1,Brighton And Hove Albion,2022
+22-05-22,16:00,Matchweek 38,Sun,Home,W,3,1,West Ham,1.6,0.2,50,31604,Lewis Dunk,4-3-2-1,4-2-3-1,Kevin Friend,18,7,16.4,0,0,0,Brighton And Hove Albion,2022
+21-08-22,14:00,Matchweek 3,Sun,Away,W,2,0,West Ham,1.7,0.8,50,62449,Lewis Dunk,3-5-1-1,4-2-3-1,Anthony Taylor,10,1,18.8,0,1,1,Brighton And Hove Albion,2023
+26-12-22,15:00,Matchweek 17,Mon,Away,W,3,1,Southampton,0.6,1.9,66,31010,Lewis Dunk,4-2-3-1,4-2-3-1,Robert Jones,7,4,13.7,0,0,0,Brighton And Hove Albion,2023
+14-01-23,15:00,Matchweek 20,Sat,Home,W,3,0,Liverpool,1.9,1,61,31645,Lewis Dunk,4-2-3-1,4-1-2-1-2,Darren England,16,8,16.3,0,0,0,Brighton And Hove Albion,2023
+18-02-23,15:00,Matchweek 24,Sat,Home,L,0,1,Fulham,2.2,0.3,65,31619,Lewis Dunk,4-2-3-1,4-2-3-1,Darren England,21,7,15.6,1,0,0,Brighton And Hove Albion,2023
+04-03-23,15:00,Matchweek 26,Sat,Home,W,4,0,West Ham,3.5,0.3,65,31523,Lewis Dunk,4-2-3-1,4-2-3-1,Stuart Attwell,19,8,16.3,0,1,1,Brighton And Hove Albion,2023
+11-03-23,15:00,Matchweek 27,Sat,Away,D,2,2,Leeds United,2.7,0.9,62,36471,Lewis Dunk,4-2-3-1,4-2-3-1,Paul Tierney,15,3,16,0,0,0,Brighton And Hove Albion,2023
+04-04-23,19:45,Matchweek 7,Tue,Away,W,2,0,Bournemouth,2.7,1.7,63,10266,Lewis Dunk,4-2-3-1,4-4-1-1,Darren Bond,16,6,16.9,0,0,0,Brighton And Hove Albion,2023
+15-04-23,15:00,Matchweek 31,Sat,Away,W,2,1,Chelsea,2.9,0.5,57,40126,Lewis Dunk,4-2-3-1,4-2-3-1,Robert Jones,26,10,17.2,0,0,0,Brighton And Hove Albion,2023
+08-05-23,17:30,Matchweek 35,Mon,Home,L,1,5,Everton,3.2,2.3,78,31567,Lewis Dunk,4-2-3-1,4-2-3-1,Simon Hooper,23,5,13.3,0,0,0,Brighton And Hove Albion,2023
+21-05-23,14:00,Matchweek 37,Sun,Home,W,3,1,Southampton,2.5,0.6,63,31507,Lewis Dunk,4-2-3-1,4-1-4-1,Paul Tierney,26,8,17.4,0,0,0,Brighton And Hove Albion,2023
+19-08-23,15:00,Matchweek 2,Sat,Away,W,4,1,Wolves,2.2,2.1,53,31317,Lewis Dunk,4-2-3-1,4-4-1-1,Andy Madley,16,8,15.6,0,0,0,Brighton And Hove Albion,2024
+26-08-23,17:30,Matchweek 3,Sat,Home,L,1,3,West Ham,1.5,3,78,31508,Lewis Dunk,4-2-3-1,4-1-4-1,Anthony Taylor,25,10,19.5,1,0,0,Brighton And Hove Albion,2024
+16-09-23,15:00,Matchweek 5,Sat,Away,W,3,1,Manchester Utd,1.7,1,56,73592,Lewis Dunk,4-2-3-1,4-1-2-1-2,Jarred Gillett,10,8,17.1,0,0,0,Brighton And Hove Albion,2024
+24-09-23,14:00,Matchweek 6,Sun,Home,W,3,1,Bournemouth,1.9,1.1,61,31617,Lewis Dunk,4-2-3-1,4-2-3-1,John Brooks,13,4,17.1,0,0,0,Brighton And Hove Albion,2024
+30-09-23,12:30,Matchweek 7,Sat,Away,L,1,6,Aston Villa,1.7,1.6,61,40636,Lewis Dunk,4-2-3-1,4-2-3-1,Andy Madley,11,3,15.4,0,0,0,Brighton And Hove Albion,2024
+21-10-23,15:00,Matchweek 9,Sat,Away,L,1,2,Manchester City,0.8,0.8,45,53466,Lewis Dunk,4-2-3-1,3-2-4-1,Robert Jones,5,3,12.1,0,0,0,Brighton And Hove Albion,2024
+25-11-23,15:00,Matchweek 13,Sat,Away,W,3,2,Nott'ham Forest,1.3,1.9,53,29404,Lewis Dunk,4-2-3-1,4-1-4-1,Anthony Taylor,9,4,19.9,1,1,1,Brighton And Hove Albion,2024
+03-12-23,14:00,Matchweek 14,Sun,Away,L,2,3,Chelsea,1.1,2.1,68,39647,Adam Lallana,4-2-3-1,4-2-3-1,Craig Pawson,18,9,18.6,1,0,0,Brighton And Hove Albion,2024
+28-12-23,19:30,Matchweek 19,Thu,Home,W,4,2,Tottenham,3.2,2.3,45,31675,Lewis Dunk,4-1-2-1-2,4-2-3-1,Jarred Gillett,13,7,15.2,0,2,2,Brighton And Hove Albion,2024
+02-01-24,19:30,Matchweek 20,Tue,Away,D,0,0,West Ham,2.3,0.7,68,62462,Pascal Groß,4-3-1-2,4-2-3-1,Samuel Barrott,22,8,14.4,0,0,0,Brighton And Hove Albion,2024
+10-02-24,15:00,Matchweek 24,Sat,Away,L,1,2,Tottenham,1.2,1.6,48,61445,Lewis Dunk,4-2-3-1,4-2-3-1,Samuel Barrott,5,2,17.8,0,1,1,Brighton And Hove Albion,2024
+18-02-24,14:00,Matchweek 25,Sun,Away,W,5,0,Sheffield Utd,2.9,0.6,79,29522,Lewis Dunk,4-2-3-1,3-5-1-1,Stuart Attwell,24,9,15.1,0,0,0,Brighton And Hove Albion,2024
+24-02-24,15:00,Matchweek 26,Sat,Home,D,1,1,Everton,1.4,0.3,64,41646,Lewis Dunk,4-2-3-1,4-4-1-1,Tony Harrington,23,7,16.3,1,0,0,Brighton And Hove Albion,2024
+25-04-24,20:00,Matchweek 29,Thu,Home,L,0,4,Manchester City,0.6,1.4,36,31596,Lewis Dunk,4-2-3-1,4-1-4-1,Jarred Gillett,7,3,16,0,0,0,Brighton And Hove Albion,2024
+05-05-24,14:00,Matchweek 36,Sun,Home,W,1,0,Aston Villa,2.5,0.1,52,31596,Lewis Dunk,4-2-3-1,4-2-3-1,Robert Jones,14,7,16.3,0,0,1,Brighton And Hove Albion,2024
+15-05-24,19:45,Matchweek 34,Wed,Home,L,1,2,Chelsea,1.3,1.5,55,31555,Lewis Dunk,4-2-3-1,4-2-3-1,Michael Salisbury,12,2,15.3,0,0,0,Brighton And Hove Albion,2024
+19-05-24,16:00,Matchweek 38,Sun,Home,L,0,2,Manchester Utd,1.7,1.3,55,31662,Adam Lallana,4-2-3-1,4-2-2-2,Craig Pawson,17,2,14.2,0,0,0,Brighton And Hove Albion,2024
+17-08-24,15:00,Matchweek 1,Sat,Away,W,3,0,Everton,1.4,0.5,60,39217,Lewis Dunk,4-2-3-1,4-2-3-1,Simon Hooper,10,5,13.8,0,0,0,Brighton And Hove Albion,2025
+24-08-24,12:30,Matchweek 2,Sat,Home,W,2,1,Manchester Utd,2.1,1.4,48,31537,Lewis Dunk,4-2-3-1,4-2-3-1,Craig Pawson,14,4,14.2,1,0,0,Brighton And Hove Albion,2025
+22-09-24,14:00,Matchweek 5,Sun,Home,D,2,2,Nott'ham Forest,1,1.4,70,31444,Lewis Dunk,4-2-3-1,4-2-3-1,Robert Jones,14,3,17.4,1,0,0,Brighton And Hove Albion,2025
+23-11-24,15:00,Matchweek 12,Sat,Away,W,2,1,Bournemouth,0.9,1.6,45,11196,Danny Welbeck,4-2-3-1,4-2-3-1,Stuart Attwell,6,4,13.9,0,0,0,Brighton And Hove Albion,2025
+08-12-24,14:00,Matchweek 15,Sun,Away,D,2,2,Leicester City,1.5,1.3,44,31647,Lewis Dunk,4-2-3-1,4-2-3-1,Stuart Attwell,16,7,19,2,0,0,Brighton And Hove Albion,2025
+21-12-24,15:00,Matchweek 17,Sat,Away,D,1,1,West Ham,0.9,1.2,53,62460,Lewis Dunk,4-2-3-1,4-1-4-1,Robert Jones,12,6,15,0,0,0,Brighton And Hove Albion,2025
+27-12-24,19:30,Matchweek 18,Fri,Home,D,0,0,Brentford,1.3,1.1,57,31548,Lewis Dunk,4-2-3-1,4-2-3-1,Andy Madley,24,7,18,1,0,0,Brighton And Hove Albion,2025
+30-12-24,19:45,Matchweek 19,Mon,Away,D,2,2,Aston Villa,1.1,1.8,41,41414,Lewis Dunk,4-2-3-1,4-2-3-1,Craig Pawson,13,4,19.1,0,0,0,Brighton And Hove Albion,2025
+16-01-25,19:30,Matchweek 21,Thu,Away,W,2,0,Ipswich Town,1,0.3,53,29403,Adam Webster,4-1-4-1,4-2-3-1,Tony Harrington,11,5,14.1,0,0,0,Brighton And Hove Albion,2025
+25-01-25,15:00,Matchweek 23,Sat,Home,L,0,1,Everton,0.7,0.8,69,31087,Lewis Dunk,4-2-3-1,4-2-3-1,Tim Robinson,16,1,19.6,0,0,0,Brighton And Hove Albion,2025
+25-02-25,19:30,Matchweek 27,Tue,Home,W,2,1,Bournemouth,2.4,1.5,44,31138,Adam Webster,4-2-3-1,4-2-3-1,Michael Oliver,10,3,17.4,1,1,1,Brighton And Hove Albion,2025
+15-03-25,15:00,Matchweek 29,Sat,Away,D,2,2,Manchester City,2,1.7,40,52471,Adam Webster,4-2-3-1,4-2-3-1,Simon Hooper,15,3,14.4,1,0,0,Brighton And Hove Albion,2025
+02-04-25,19:45,Matchweek 30,Wed,Home,L,0,3,Aston Villa,0.9,1.2,56,27895,Lewis Dunk,4-2-3-1,4-2-3-1,Stuart Attwell,11,4,17,1,0,0,Brighton And Hove Albion,2025
+12-04-25,15:00,Matchweek 32,Sat,Home,D,2,2,Leicester City,3.8,1.5,59,31150,Lewis Dunk,4-1-4-1,4-2-3-1,Darren Bond,19,5,15.8,1,2,2,Brighton And Hove Albion,2025
+19-04-25,15:00,Matchweek 33,Sat,Away,L,2,4,Brentford,1.4,2.1,53,17083,Lewis Dunk,4-2-3-1,4-2-3-1,Tim Robinson,12,3,15.5,2,0,0,Brighton And Hove Albion,2025
+19-05-25,20:00,Matchweek 37,Mon,Home,W,3,2,Liverpool,2.2,2.2,49,31611,Danny Welbeck,4-2-3-1,4-2-3-1,Andy Madley,25,12,17.5,1,0,0,Brighton And Hove Albion,2025
+18-09-23,19:45,Matchweek 5,Mon,Away,D,1,1,Nott'ham Forest,0.5,0.7,54,28958,Josh Brownhill,4-2-3-1,4-2-3-1,Robert Jones,10,3,18.9,0,0,0,Burnley,2024
+18-01-22,20:00,Matchweek 24,Tue,Away,D,1,1,Brighton,0.7,0.7,56,30880,César Azpilicueta,4-2-2-2,4-1-4-1,Kevin Friend,15,3,21.1,1,0,0,Chelsea,2022
+20-04-22,19:45,Matchweek 25,Wed,Home,L,2,4,Arsenal,0.7,2,67,32249,César Azpilicueta,3-4-1-2,4-2-3-1,Jonathan Moss,11,2,15.9,0,0,0,Chelsea,2022
+28-04-22,19:45,Matchweek 37,Thu,Away,D,1,1,Manchester Utd,1.9,0.5,64,73564,César Azpilicueta,3-4-1-2,4-2-3-1,Mike Dean,21,6,17.4,0,0,0,Chelsea,2022
+30-08-22,19:45,Matchweek 5,Tue,Away,L,1,2,Southampton,1.1,1.1,67,31542,César Azpilicueta,4-2-2-2,4-2-3-1,Michael Oliver,10,4,14.5,0,0,0,Chelsea,2023
+03-09-22,15:00,Matchweek 6,Sat,Home,W,2,1,West Ham,0.9,1.1,67,39923,Thiago Silva,3-1-4-2,3-4-1-2,Andy Madley,8,3,17.2,0,0,0,Chelsea,2023
+08-10-22,15:00,Matchweek 10,Sat,Home,W,3,0,Wolves,1.9,1.1,57,39940,César Azpilicueta,4-2-3-1,4-2-3-1,Simon Hooper,20,7,14.7,0,0,0,Chelsea,2023
+05-01-23,20:00,Matchweek 19,Thu,Home,L,0,1,Manchester City,0.4,2,48,39998,César Azpilicueta,4-2-3-1,3-2-4-1,Paul Tierney,8,2,17.2,0,0,0,Chelsea,2023
+15-01-23,14:00,Matchweek 20,Sun,Home,W,1,0,Crystal Palace,1.5,0.7,61,40075,Jorginho,4-2-3-1,4-2-3-1,Peter Bankes,15,5,14.8,0,0,0,Chelsea,2023
+15-04-23,15:00,Matchweek 31,Sat,Home,L,1,2,Brighton,0.5,2.9,43,40126,Kepa Arrizabalaga,4-2-3-1,4-2-3-1,Robert Jones,8,2,18.9,0,0,0,Chelsea,2023
+17-09-23,14:00,Matchweek 5,Sun,Away,D,0,0,Bournemouth,1.8,1,64,10421,Conor Gallagher,4-2-3-1,4-2-3-1,David Coote,14,6,15,1,0,0,Chelsea,2024
+24-09-23,14:00,Matchweek 6,Sun,Home,L,0,1,Aston Villa,1.3,1,53,39700,Conor Gallagher,4-2-3-1,4-2-3-1,Jarred Gillett,10,4,17.8,0,0,0,Chelsea,2024
+06-11-23,20:00,Matchweek 11,Mon,Away,W,4,1,Tottenham,4.1,0.9,60,61726,Reece James,4-2-3-1,4-2-3-1,Michael Oliver,16,6,16.8,0,1,1,Chelsea,2024
+12-11-23,16:30,Matchweek 12,Sun,Home,D,4,4,Manchester City,2.9,2.9,45,39532,Reece James,4-2-3-1,3-2-4-1,Anthony Taylor,16,8,19.1,1,1,1,Chelsea,2024
+03-12-23,14:00,Matchweek 14,Sun,Home,W,3,2,Brighton,2.1,1.1,32,39647,Conor Gallagher,4-2-3-1,4-2-3-1,Craig Pawson,7,3,19.6,0,1,1,Chelsea,2024
+06-12-23,20:15,Matchweek 15,Wed,Away,L,1,2,Manchester Utd,1.5,4.1,55,73607,Levi Colwill,4-2-3-1,4-2-3-1,Chris Kavanagh,13,3,15,0,0,0,Chelsea,2024
+10-12-23,14:00,Matchweek 16,Sun,Away,L,0,2,Everton,0.9,1.2,71,39280,Reece James,4-2-3-1,4-4-1-1,Michael Oliver,16,4,18.5,1,0,0,Chelsea,2024
+16-12-23,15:00,Matchweek 17,Sat,Home,W,2,0,Sheffield Utd,3.1,0.4,78,39599,Conor Gallagher,4-2-3-1,4-1-4-1,Andy Madley,15,6,17.2,1,0,0,Chelsea,2024
+13-01-24,12:30,Matchweek 21,Sat,Home,W,1,0,Fulham,2.2,0.8,55,39643,Conor Gallagher,4-2-3-1,4-2-3-1,Anthony Taylor,16,2,17.5,0,1,1,Chelsea,2024
+12-02-24,20:00,Matchweek 24,Mon,Away,W,3,1,Crystal Palace,1.4,0.6,77,25110,Ben Chilwell,4-2-3-1,4-1-4-1,Michael Oliver,14,5,15.3,0,0,0,Chelsea,2024
+17-02-24,17:30,Matchweek 25,Sat,Away,D,1,1,Manchester City,1.4,2.6,30,52178,Ben Chilwell,4-2-3-1,4-1-4-1,Andy Madley,9,6,12.8,0,0,0,Chelsea,2024
+04-04-24,20:15,Matchweek 31,Thu,Home,W,4,3,Manchester Utd,3,1.5,57,39694,Conor Gallagher,4-2-3-1,4-2-3-1,Jarred Gillett,26,8,19,1,2,2,Chelsea,2024
+15-04-24,20:00,Matchweek 33,Mon,Home,W,6,0,Everton,3.1,1.5,58,39392,Conor Gallagher,4-2-3-1,4-4-1-1,Paul Tierney,13,9,18.8,0,1,1,Chelsea,2024
+27-04-24,20:00,Matchweek 35,Sat,Away,D,2,2,Aston Villa,1.6,1.1,71,42354,Conor Gallagher,4-2-3-1,4-4-1-1,Craig Pawson,21,5,21.7,1,0,0,Chelsea,2024
+02-05-24,19:30,Matchweek 26,Thu,Home,W,2,0,Tottenham,2.2,1.6,37,39086,Conor Gallagher,4-2-3-1,4-2-3-1,Robert Jones,16,4,16.1,2,0,0,Chelsea,2024
+05-05-24,14:00,Matchweek 36,Sun,Home,W,5,0,West Ham,4.1,0.9,69,39295,Conor Gallagher,4-2-3-1,4-2-3-1,Andy Madley,25,14,15.7,1,0,0,Chelsea,2024
+15-05-24,19:45,Matchweek 34,Wed,Away,W,2,1,Brighton,1.5,1.3,45,31555,Conor Gallagher,4-2-3-1,4-2-3-1,Michael Salisbury,14,6,20.3,2,0,0,Chelsea,2024
+19-05-24,16:00,Matchweek 38,Sun,Home,W,2,1,Bournemouth,1.1,2.2,61,39724,Conor Gallagher,4-2-3-1,4-2-3-1,Anthony Taylor,16,6,18.2,0,0,0,Chelsea,2024
+18-08-24,16:30,Matchweek 1,Sun,Home,L,0,2,Manchester City,1,0.8,48,39818,Enzo Fernández,4-2-3-1,3-2-4-1,Anthony Taylor,10,3,17.1,0,0,0,Chelsea,2025
+25-08-24,14:00,Matchweek 2,Sun,Away,W,6,2,Wolves,1.6,1.9,60,31235,Enzo Fernández,4-2-3-1,4-2-3-1,Darren England,14,8,15.4,1,0,0,Chelsea,2025
+14-09-24,20:00,Matchweek 4,Sat,Away,W,1,0,Bournemouth,0.8,1.7,66,11235,Moisés Caicedo,4-2-3-1,4-2-3-1,Anthony Taylor,10,3,18.2,0,0,0,Chelsea,2025
+06-10-24,14:00,Matchweek 7,Sun,Home,D,1,1,Nott'ham Forest,2.3,0.9,65,39501,Enzo Fernández,4-2-3-1,4-2-3-1,Chris Kavanagh,22,8,17.2,0,0,0,Chelsea,2025
+20-10-24,16:30,Matchweek 8,Sun,Away,L,1,2,Liverpool,1,1.9,57,60277,Reece James,4-2-3-1,4-2-3-1,John Brooks,12,2,16.1,1,0,0,Chelsea,2025
+03-11-24,16:30,Matchweek 10,Sun,Away,D,1,1,Manchester Utd,1.1,2,54,73813,Reece James,4-2-3-1,4-2-3-1,Robert Jones,12,3,16,0,0,0,Chelsea,2025
+23-11-24,12:30,Matchweek 12,Sat,Away,W,2,1,Leicester City,2.7,1.1,63,31880,Enzo Fernández,4-2-3-1,4-4-1-1,Andy Madley,16,6,14.2,0,0,0,Chelsea,2025
+01-12-24,13:30,Matchweek 13,Sun,Home,W,3,0,Aston Villa,1.6,1.2,64,40853,Enzo Fernández,4-2-3-1,4-2-3-1,Stuart Attwell,17,8,15.8,0,0,0,Chelsea,2025
+14-01-25,19:30,Matchweek 21,Tue,Home,D,2,2,Bournemouth,2.5,1.2,57,39092,Enzo Fernández,4-2-3-1,4-2-3-1,Robert Jones,26,10,16.6,2,0,0,Chelsea,2025
+22-02-25,17:30,Matchweek 26,Sat,Away,L,1,2,Aston Villa,2.3,2.3,48,42423,Reece James,4-2-3-1,4-2-3-1,Michael Oliver,15,6,16.3,0,0,0,Chelsea,2025
+06-04-25,14:00,Matchweek 31,Sun,Away,D,0,0,Brentford,1.2,1.1,58,17183,Reece James,4-2-3-1,4-2-3-1,Michael Oliver,21,5,19,0,0,0,Chelsea,2025
+13-04-25,14:00,Matchweek 32,Sun,Home,D,2,2,Ipswich Town,2.2,1.1,73,39805,Enzo Fernández,4-2-3-1,4-2-3-1,Stuart Attwell,34,9,18,0,0,0,Chelsea,2025
+20-04-25,14:00,Matchweek 33,Sun,Away,W,2,1,Fulham,0.9,0.3,59,27712,Reece James,4-2-3-1,4-2-3-1,Anthony Taylor,13,7,17.5,1,0,0,Chelsea,2025
+26-04-25,12:30,Matchweek 34,Sat,Home,W,1,0,Everton,0.8,0.4,55,39894,Enzo Fernández,4-2-3-1,4-2-3-1,Chris Kavanagh,10,7,18.3,0,0,0,Chelsea,2025
+04-05-25,16:30,Matchweek 35,Sun,Home,W,3,1,Liverpool,3.1,1,36,39829,Enzo Fernández,4-2-3-1,4-2-3-1,Simon Hooper,16,5,14.3,0,1,1,Chelsea,2025
+25-05-25,16:00,Matchweek 38,Sun,Away,W,1,0,Nott'ham Forest,1.1,1.2,48,30263,Reece James,4-2-3-1,4-3-1-2,Anthony Taylor,6,2,14.3,0,0,0,Chelsea,2025
+18-10-21,20:00,Matchweek 8,Mon,Away,D,2,2,Arsenal,0.7,1.7,46,59475,Luka Milivojević,4-2-3-1,4-1-4-1,Mike Dean,9,6,21.4,0,0,0,Crystal Palace,2022
+04-04-22,20:00,Matchweek 31,Mon,Home,W,3,0,Arsenal,1.5,0.8,32,25149,Marc Guéhi,4-2-3-1,4-2-3-1,Paul Tierney,5,4,21,1,1,1,Crystal Palace,2022
+10-04-22,14:00,Matchweek 32,Sun,Away,L,1,2,Leicester City,1.4,1,49,31896,Marc Guéhi,4-2-3-1,4-2-3-1,Robert Jones,10,2,14,0,0,1,Crystal Palace,2022
+22-10-22,15:00,Matchweek 13,Sat,Away,L,0,3,Everton,0.9,1.4,54,38939,Luka Milivojević,4-1-4-1,4-2-3-1,Simon Hooper,9,2,17.1,2,0,0,Crystal Palace,2023
+15-01-23,14:00,Matchweek 20,Sun,Away,L,0,1,Chelsea,0.7,1.5,39,40075,Marc Guéhi,4-2-3-1,4-2-3-1,Peter Bankes,10,5,17.9,0,0,0,Crystal Palace,2023
+18-01-23,20:00,Matchweek 7,Wed,Home,D,1,1,Manchester Utd,0.5,2.1,40,23343,Marc Guéhi,4-2-3-1,4-2-3-1,Robert Jones,10,5,18.2,2,0,0,Crystal Palace,2023
+04-02-23,15:00,Matchweek 22,Sat,Away,L,1,2,Manchester Utd,1.3,2,48,73420,Marc Guéhi,4-2-3-1,4-2-3-1,Andre Marriner,10,3,12.8,0,0,0,Crystal Palace,2023
+04-03-23,15:00,Matchweek 26,Sat,Away,L,0,1,Aston Villa,0.2,1.2,42,41893,Marc Guéhi,4-2-3-1,4-2-3-1,Craig Pawson,3,0,16.9,0,0,0,Crystal Palace,2023
+13-05-23,15:00,Matchweek 36,Sat,Home,W,2,0,Bournemouth,1.5,0.3,59,25034,Wilfried Zaha,4-2-3-1,4-2-3-1,Michael Salisbury,17,5,15.2,0,0,0,Crystal Palace,2023
+20-05-23,15:00,Matchweek 37,Sat,Away,D,2,2,Fulham,1.6,1.7,51,24356,Joel Ward,4-2-3-1,4-2-3-1,Joshua Smith,11,5,16.9,1,0,0,Crystal Palace,2023
+16-09-23,15:00,Matchweek 5,Sat,Away,L,1,3,Aston Villa,1.2,3,34,40809,Joel Ward,4-4-1-1,4-2-3-1,Darren England,6,3,16.1,0,0,0,Crystal Palace,2024
+27-10-23,20:00,Matchweek 10,Fri,Home,L,1,2,Tottenham,0.6,1.1,25,25074,Joel Ward,4-2-3-1,4-2-3-1,Andy Madley,13,3,17.2,0,0,0,Crystal Palace,2024
+11-11-23,15:00,Matchweek 12,Sat,Home,L,2,3,Everton,2.2,1.5,67,25103,Joel Ward,4-2-3-1,4-4-1-1,Samuel Barrott,12,3,17.9,0,1,1,Crystal Palace,2024
+06-12-23,19:30,Matchweek 15,Wed,Home,L,0,2,Bournemouth,1,1.8,59,25078,Joel Ward,4-2-3-1,4-2-3-1,Craig Pawson,16,3,18.9,1,0,0,Crystal Palace,2024
+12-02-24,20:00,Matchweek 24,Mon,Home,L,1,3,Chelsea,0.6,1.4,23,25110,Joachim Andersen,4-1-4-1,4-2-3-1,Michael Oliver,13,4,18.7,0,0,0,Crystal Palace,2024
+21-10-24,20:00,Matchweek 8,Mon,Away,L,0,1,Nott'ham Forest,1,1.7,49,29443,Marc Guéhi,3-1-4-2,4-2-3-1,Tim Robinson,20,7,21.1,0,0,0,Crystal Palace,2025
+21-08-21,15:00,Matchweek 2,Sat,Away,D,2,2,Leeds United,1.8,1.2,31,36293,Séamus Coleman,4-4-1-1,3-3-3-1,Darren England,16,7,20.9,0,1,1,Everton,2022
+02-10-21,12:30,Matchweek 7,Sat,Away,D,1,1,Manchester Utd,1.3,1,28,73128,Lucas Digne,4-4-1-1,4-2-3-1,Michael Oliver,12,2,14.5,0,0,0,Everton,2022
+17-10-21,14:00,Matchweek 8,Sun,Home,L,0,1,West Ham,0.9,1.2,39,39132,Séamus Coleman,4-4-1-1,4-2-3-1,Stuart Attwell,15,2,14.7,0,0,0,Everton,2022
+23-10-21,15:00,Matchweek 9,Sat,Home,L,2,5,Watford,1.5,3.7,49,38834,Séamus Coleman,4-4-1-1,4-1-4-1,Graham Scott,15,4,15.7,0,0,0,Everton,2022
+06-12-21,20:00,Matchweek 15,Mon,Home,W,2,1,Arsenal,0.9,1,37,38906,Séamus Coleman,4-4-1-1,4-2-3-1,Mike Dean,11,5,17.1,0,0,0,Everton,2022
+22-10-22,15:00,Matchweek 13,Sat,Home,W,3,0,Crystal Palace,1.4,0.9,46,38939,Séamus Coleman,4-2-3-1,4-1-4-1,Simon Hooper,9,6,16.8,0,0,0,Everton,2023
+29-10-22,17:30,Matchweek 14,Sat,Away,D,0,0,Fulham,0.9,1.9,44,23534,Séamus Coleman,4-2-3-1,4-2-3-1,John Brooks,9,4,12.2,0,0,0,Everton,2023
+08-05-23,17:30,Matchweek 35,Mon,Away,W,5,1,Brighton,2.3,3.2,22,31567,Jordan Pickford,4-2-3-1,4-2-3-1,Simon Hooper,10,5,12.8,0,0,0,Everton,2023
+14-05-23,14:00,Matchweek 36,Sun,Home,L,0,3,Manchester City,1.6,0.8,37,39376,Jordan Pickford,4-2-3-1,4-2-3-1,Anthony Taylor,7,2,7.6,0,0,0,Everton,2023
+20-08-23,14:00,Matchweek 2,Sun,Away,L,0,4,Aston Villa,0.6,2.9,40,41694,James Tarkowski,4-1-4-1,4-2-3-1,Anthony Taylor,9,2,14.7,0,0,0,Everton,2024
+26-08-23,15:00,Matchweek 3,Sat,Home,L,0,1,Wolves,1.3,1.1,47,38851,James Tarkowski,4-1-4-1,4-4-1-1,Craig Pawson,15,7,13.8,0,0,0,Everton,2024
+07-10-23,15:00,Matchweek 8,Sat,Home,W,3,0,Bournemouth,2.4,0.7,48,38815,James Tarkowski,4-4-1-1,4-2-3-1,David Coote,25,8,15.8,0,0,0,Everton,2024
+29-10-23,13:00,Matchweek 10,Sun,Away,W,1,0,West Ham,0.8,0.7,36,62469,James Tarkowski,4-4-1-1,4-2-3-1,Stuart Attwell,10,4,17.4,0,0,0,Everton,2024
+11-11-23,15:00,Matchweek 12,Sat,Away,W,3,2,Crystal Palace,1.5,2.2,33,25103,James Tarkowski,4-4-1-1,4-2-3-1,Samuel Barrott,8,4,14.5,0,0,0,Everton,2024
+26-11-23,16:30,Matchweek 13,Sun,Home,L,0,3,Manchester Utd,2.4,2.2,51,39257,James Tarkowski,4-4-1-1,4-2-3-1,John Brooks,24,6,16.9,0,0,0,Everton,2024
+10-12-23,14:00,Matchweek 16,Sun,Home,W,2,0,Chelsea,1.2,0.9,29,39280,James Tarkowski,4-4-1-1,4-2-3-1,Michael Oliver,9,5,16.4,0,0,0,Everton,2024
+23-12-23,15:00,Matchweek 18,Sat,Away,L,1,2,Tottenham,1.8,1.5,39,61808,James Tarkowski,4-2-3-1,4-2-3-1,Stuart Attwell,18,8,15.8,0,0,0,Everton,2024
+27-12-23,20:15,Matchweek 19,Wed,Home,L,1,3,Manchester City,1,2.4,28,39327,James Tarkowski,4-2-3-1,4-2-3-1,John Brooks,7,2,12.5,0,0,0,Everton,2024
+30-01-24,19:45,Matchweek 22,Tue,Away,D,0,0,Fulham,1.9,1.6,30,24376,James Tarkowski,4-4-1-1,4-2-3-1,Thomas Bramall,21,2,14.4,2,0,0,Everton,2024
+03-02-24,12:30,Matchweek 23,Sat,Home,D,2,2,Tottenham,2.6,1,43,39321,James Tarkowski,4-4-1-1,4-2-3-1,Michael Oliver,14,4,14.3,0,0,0,Everton,2024
+10-02-24,12:30,Matchweek 24,Sat,Away,L,0,2,Manchester City,0.3,1.6,28,52187,James Tarkowski,4-2-3-1,4-1-4-1,John Brooks,5,1,22.9,0,0,0,Everton,2024
+24-02-24,15:00,Matchweek 26,Sat,Away,D,1,1,Brighton,0.3,1.4,36,41646,James Tarkowski,4-4-1-1,4-2-3-1,Tony Harrington,6,2,16,0,0,0,Everton,2024
+02-03-24,15:00,Matchweek 27,Sat,Home,L,1,3,West Ham,2.7,1.9,55,39262,James Tarkowski,4-4-1-1,4-2-3-1,Craig Pawson,21,9,21.8,0,0,1,Everton,2024
+09-03-24,12:30,Matchweek 28,Sat,Away,L,0,2,Manchester Utd,1.6,2.7,49,73601,James Tarkowski,4-4-1-1,4-2-4-0,Simon Hooper,23,6,16.9,1,0,0,Everton,2024
+30-03-24,15:00,Matchweek 30,Sat,Away,L,1,2,Bournemouth,1,1.3,52,11207,Séamus Coleman,4-4-1-1,4-2-3-1,Samuel Barrott,7,3,16,0,0,0,Everton,2024
+15-04-24,20:00,Matchweek 33,Mon,Away,L,0,6,Chelsea,1.5,3.1,42,39392,Séamus Coleman,4-4-1-1,4-2-3-1,Paul Tierney,10,2,13.7,0,0,0,Everton,2024
+21-04-24,13:30,Matchweek 34,Sun,Home,W,2,0,Nott'ham Forest,0.3,0.9,41,39239,James Tarkowski,4-1-4-1,4-2-3-1,Anthony Taylor,7,4,18.7,0,0,0,Everton,2024
+17-08-24,15:00,Matchweek 1,Sat,Home,L,0,3,Brighton,0.5,1.4,40,39217,James Tarkowski,4-2-3-1,4-2-3-1,Simon Hooper,9,1,18.4,0,0,0,Everton,2025
+31-08-24,15:00,Matchweek 3,Sat,Home,L,2,3,Bournemouth,1.8,2.4,47,38805,Séamus Coleman,4-2-3-1,4-2-3-1,Stuart Attwell,18,8,15.7,0,0,0,Everton,2025
+14-09-24,17:30,Matchweek 4,Sat,Away,L,2,3,Aston Villa,0.9,2.1,28,41573,James Tarkowski,4-2-3-1,4-2-3-1,Craig Pawson,6,2,12.6,0,0,0,Everton,2025
+21-09-24,15:00,Matchweek 5,Sat,Away,D,1,1,Leicester City,1.1,0.7,42,31765,James Tarkowski,4-2-3-1,4-2-3-1,Darren England,17,5,17.7,1,0,0,Everton,2025
+19-10-24,15:00,Matchweek 8,Sat,Away,W,2,0,Ipswich Town,1.7,1.3,45,29862,James Tarkowski,4-2-3-1,4-2-3-1,Michael Oliver,11,8,16.4,1,0,0,Everton,2025
+26-10-24,17:30,Matchweek 9,Sat,Home,D,1,1,Fulham,0.8,1.2,40,38742,James Tarkowski,4-2-3-1,4-2-3-1,John Brooks,10,5,14.3,0,0,0,Everton,2025
+09-11-24,15:00,Matchweek 11,Sat,Away,D,0,0,West Ham,1.1,0.8,51,62463,James Tarkowski,4-2-3-1,4-1-4-1,Stuart Attwell,18,4,18.2,0,0,0,Everton,2025
+04-01-25,15:00,Matchweek 20,Sat,Away,L,0,1,Bournemouth,0.7,1.8,42,11223,James Tarkowski,4-2-3-1,4-2-3-1,John Brooks,9,0,20.7,0,0,0,Everton,2025
+15-01-25,19:30,Matchweek 21,Wed,Home,L,0,1,Aston Villa,1.1,1.2,50,39085,James Tarkowski,4-2-3-1,4-2-3-1,Samuel Barrott,10,2,16.4,0,0,0,Everton,2025
+25-01-25,15:00,Matchweek 23,Sat,Away,W,1,0,Brighton,0.8,0.7,31,31087,James Tarkowski,4-2-3-1,4-2-3-1,Tim Robinson,2,0,24.6,0,1,1,Everton,2025
+01-02-25,15:00,Matchweek 24,Sat,Home,W,4,0,Leicester City,2.5,0.3,48,39376,James Tarkowski,4-2-3-1,4-2-3-1,Darren Bond,13,7,13.5,0,0,0,Everton,2025
+12-02-25,19:30,Matchweek 15,Wed,Home,D,2,2,Liverpool,1,0.6,37,39280,James Tarkowski,4-2-3-1,4-2-3-1,Michael Oliver,10,3,18.3,0,0,0,Everton,2025
+26-02-25,19:30,Matchweek 27,Wed,Away,D,1,1,Brentford,1.5,1.4,48,17082,James Tarkowski,4-2-3-1,4-2-3-1,Simon Hooper,14,4,20.7,0,0,0,Everton,2025
+02-04-25,20:00,Matchweek 30,Wed,Away,L,0,1,Liverpool,0.9,1.5,27,60457,James Tarkowski,4-2-3-1,4-2-3-1,Samuel Barrott,5,0,19.1,0,0,0,Everton,2025
+12-04-25,15:00,Matchweek 32,Sat,Away,W,1,0,Nott'ham Forest,1.4,0.5,57,30199,James Tarkowski,4-2-3-1,4-2-3-1,Craig Pawson,13,5,18.4,0,0,0,Everton,2025
+19-04-25,15:00,Matchweek 33,Sat,Home,L,0,2,Manchester City,0.9,2,33,39332,James Tarkowski,4-2-3-1,4-2-3-1,Simon Hooper,8,2,13.7,0,0,0,Everton,2025
+26-04-25,12:30,Matchweek 34,Sat,Away,L,0,1,Chelsea,0.4,0.8,45,39894,Jordan Pickford,4-2-3-1,4-2-3-1,Chris Kavanagh,6,3,16.9,0,0,0,Everton,2025
+03-05-25,15:00,Matchweek 35,Sat,Home,D,2,2,Ipswich Town,0.6,0.8,58,39305,Jordan Pickford,4-2-3-1,4-2-3-1,Lewis Smith,8,3,14.5,0,0,0,Everton,2025
+10-05-25,15:00,Matchweek 36,Sat,Away,W,3,1,Fulham,1.1,0.8,36,27653,Jordan Pickford,4-2-3-1,4-2-3-1,Darren England,11,7,12.3,0,0,0,Everton,2025
+13-08-22,15:00,Matchweek 2,Sat,Away,D,0,0,Wolves,1.5,0.9,41,31178,Tim Ream,4-2-3-1,4-2-3-1,John Brooks,8,2,15.7,0,0,1,Fulham,2023
+16-09-22,20:00,Matchweek 8,Fri,Away,W,3,2,Nott'ham Forest,0.9,1.4,59,28654,Tim Ream,4-2-3-1,3-4-1-2,Jarred Gillett,15,7,17.3,2,0,0,Fulham,2023
+09-10-22,14:00,Matchweek 10,Sun,Away,L,1,3,West Ham,0.7,2.4,50,62407,Tim Ream,4-2-3-1,4-2-3-1,Chris Kavanagh,8,2,16.6,1,0,0,Fulham,2023
+15-10-22,15:00,Matchweek 11,Sat,Home,D,2,2,Bournemouth,2.1,1,69,22541,Tim Ream,4-2-3-1,4-2-3-1,Graham Scott,18,3,18.9,0,1,1,Fulham,2023
+20-10-22,19:30,Matchweek 12,Thu,Home,W,3,0,Aston Villa,2.1,1.2,60,23508,Tim Ream,4-2-3-1,4-3-2-1,Michael Oliver,17,6,16.7,1,1,1,Fulham,2023
+23-10-22,14:00,Matchweek 13,Sun,Away,W,3,2,Leeds United,1.8,1.6,43,36447,Tim Ream,4-2-3-1,4-2-3-1,Anthony Taylor,11,4,11.9,0,0,0,Fulham,2023
+29-10-22,17:30,Matchweek 14,Sat,Home,D,0,0,Everton,1.9,0.9,56,23534,Tim Ream,4-2-3-1,4-2-3-1,John Brooks,24,6,16.4,0,0,0,Fulham,2023
+13-11-22,16:30,Matchweek 16,Sun,Home,L,1,2,Manchester Utd,1.4,2.5,53,24246,Tom Cairney,4-2-3-1,4-2-3-1,Paul Tierney,14,7,14,0,0,0,Fulham,2023
+03-01-23,19:45,Matchweek 19,Tue,Away,W,1,0,Leicester City,1.7,1.7,39,30813,Tim Ream,4-2-3-1,4-2-3-1,Darren Bond,11,2,19.4,0,0,0,Fulham,2023
+11-02-23,15:00,Matchweek 23,Sat,Home,W,2,0,Nott'ham Forest,1.5,0.7,50,24244,Tim Ream,4-2-3-1,4-2-3-1,Andy Madley,16,3,15,1,0,0,Fulham,2023
+18-02-23,15:00,Matchweek 24,Sat,Away,W,1,0,Brighton,0.3,2.2,35,31619,Tim Ream,4-2-3-1,4-2-3-1,Darren England,5,2,16,0,0,0,Fulham,2023
+01-04-23,15:00,Matchweek 29,Sat,Away,L,1,2,Bournemouth,0.8,2.6,57,10305,Tim Ream,4-2-3-1,4-4-1-1,Peter Bankes,10,2,16.5,0,0,0,Fulham,2023
+22-04-23,12:30,Matchweek 32,Sat,Home,W,2,1,Leeds United,1.7,0.8,50,24356,Tim Ream,4-2-3-1,4-2-3-1,Peter Bankes,12,5,24.4,3,0,0,Fulham,2023
+25-04-23,19:45,Matchweek 33,Tue,Away,L,0,1,Aston Villa,0.1,1,49,41046,Tim Ream,4-2-3-1,4-2-3-1,Thomas Bramall,1,0,14.7,0,0,0,Fulham,2023
+30-04-23,14:00,Matchweek 34,Sun,Home,L,1,2,Manchester City,0.2,2.5,38,24498,Tim Ream,4-2-3-1,3-2-4-1,Simon Hooper,4,1,22.4,0,0,0,Fulham,2023
+08-05-23,15:00,Matchweek 35,Mon,Home,W,5,3,Leicester City,1.6,2.8,57,24442,Tom Cairney,4-2-3-1,4-2-3-1,Robert Jones,17,7,17.5,1,0,0,Fulham,2023
+13-05-23,15:00,Matchweek 36,Sat,Away,W,2,0,Southampton,1.4,0.4,64,28978,Tom Cairney,4-2-3-1,4-2-3-1,Thomas Bramall,9,3,17.5,0,0,0,Fulham,2023
+20-05-23,15:00,Matchweek 37,Sat,Home,D,2,2,Crystal Palace,1.7,1.6,49,24356,Tom Cairney,4-2-3-1,4-2-3-1,Joshua Smith,10,3,19,1,1,1,Fulham,2023
+28-05-23,16:30,Matchweek 38,Sun,Away,L,1,2,Manchester Utd,1.8,2.9,47,73465,Tom Cairney,4-2-3-1,4-2-3-1,Robert Jones,9,2,17.6,1,0,1,Fulham,2023
+23-10-23,20:00,Matchweek 9,Mon,Away,L,0,2,Tottenham,1,1.5,45,61286,Tim Ream,4-2-3-1,4-2-3-1,Anthony Taylor,10,3,17.6,0,0,0,Fulham,2024
+04-11-23,12:30,Matchweek 11,Sat,Home,L,0,1,Manchester Utd,1,0.7,45,24415,Tim Ream,4-2-3-1,4-2-3-1,John Brooks,18,2,18.6,1,0,0,Fulham,2024
+12-11-23,14:00,Matchweek 12,Sun,Away,L,1,3,Aston Villa,0.9,3,49,41608,Tim Ream,4-2-3-1,4-2-2-2,Simon Hooper,9,5,19.5,0,0,0,Fulham,2024
+06-12-23,19:30,Matchweek 15,Wed,Home,W,5,0,Nott'ham Forest,2.5,0.3,63,24105,Tom Cairney,4-2-3-1,4-2-3-1,Joshua Smith,14,6,17.3,1,0,0,Fulham,2024
+10-12-23,14:00,Matchweek 16,Sun,Home,W,5,0,West Ham,2.3,1.3,63,23988,Tom Cairney,4-2-3-1,4-4-1-1,Paul Tierney,14,8,17.7,0,0,0,Fulham,2024
+26-12-23,15:00,Matchweek 19,Tue,Away,L,0,3,Bournemouth,0.3,1.8,57,11099,Tom Cairney,4-2-3-1,4-2-3-1,Tim Robinson,8,3,21.6,1,0,0,Fulham,2024
+13-01-24,12:30,Matchweek 21,Sat,Away,L,0,1,Chelsea,0.8,2.2,45,39643,Tom Cairney,4-2-3-1,4-2-3-1,Anthony Taylor,14,4,22,2,0,0,Fulham,2024
+30-01-24,19:45,Matchweek 22,Tue,Home,D,0,0,Everton,1.6,1.9,70,24376,Tom Cairney,4-2-3-1,4-4-1-1,Thomas Bramall,25,5,17.3,0,0,0,Fulham,2024
+10-02-24,15:00,Matchweek 24,Sat,Home,W,3,1,Bournemouth,1.6,1.8,49,24271,Tom Cairney,4-2-3-1,4-2-3-1,Darren England,7,6,11.4,0,0,0,Fulham,2024
+17-02-24,15:00,Matchweek 25,Sat,Home,L,1,2,Aston Villa,1.5,1.5,52,24401,Tom Cairney,4-2-3-1,4-2-3-1,Lewis Smith,15,4,14.7,0,0,0,Fulham,2024
+24-02-24,15:00,Matchweek 26,Sat,Away,W,2,1,Manchester Utd,1.2,1.7,43,73487,Harrison Reed,4-2-3-1,4-2-3-1,Michael Oliver,17,5,17.1,0,0,0,Fulham,2024
+09-03-24,15:00,Matchweek 28,Sat,Away,L,1,2,Wolves,2.6,0.8,52,30860,Harrison Reed,4-2-3-1,4-2-3-1,Tony Harrington,23,6,14.1,0,0,0,Fulham,2024
+16-03-24,17:30,Matchweek 29,Sat,Home,W,3,0,Tottenham,2.6,2.4,43,24410,Bernd Leno,4-2-3-1,4-2-3-1,Robert Jones,16,7,12.7,0,0,0,Fulham,2024
+02-04-24,19:30,Matchweek 31,Tue,Away,L,1,3,Nott'ham Forest,1.5,1.5,66,28997,Bernd Leno,4-2-3-1,4-2-3-1,Michael Oliver,18,3,12.3,0,0,0,Fulham,2024
+14-04-24,14:00,Matchweek 33,Sun,Away,W,2,0,West Ham,3.2,0.9,42,62459,Bernd Leno,4-2-3-1,4-2-3-1,Stuart Attwell,18,10,15.1,0,0,0,Fulham,2024
+11-05-24,12:30,Matchweek 37,Sat,Home,L,0,4,Manchester City,0.1,3.2,36,24418,Bobby De Cordova-Reid,4-2-3-1,4-2-3-1,Anthony Taylor,1,1,9.6,0,0,0,Fulham,2024
+16-08-24,20:00,Matchweek 1,Fri,Away,L,0,1,Manchester Utd,0.4,2.4,45,73297,Bernd Leno,4-2-3-1,4-2-3-1,Robert Jones,10,2,16.9,0,0,0,Fulham,2025
+24-08-24,15:00,Matchweek 2,Sat,Home,W,2,1,Leicester City,1.8,0.6,54,25401,Bernd Leno,4-2-3-1,4-2-3-1,Darren Bond,18,6,15.8,1,0,0,Fulham,2025
+14-09-24,15:00,Matchweek 4,Sat,Home,D,1,1,West Ham,1.5,0.8,54,26528,Bernd Leno,4-2-3-1,4-2-3-1,Tim Robinson,21,5,16.4,2,0,0,Fulham,2025
+19-10-24,15:00,Matchweek 8,Sat,Home,L,1,3,Aston Villa,1.8,1.6,52,26743,Bernd Leno,4-2-3-1,4-2-3-1,Darren England,9,3,12.3,0,0,1,Fulham,2025
+26-10-24,17:30,Matchweek 9,Sat,Away,D,1,1,Everton,1.2,0.8,60,38742,Bernd Leno,4-2-3-1,4-2-3-1,John Brooks,14,3,18.2,0,0,0,Fulham,2025
+04-11-24,20:00,Matchweek 10,Mon,Home,W,2,1,Brentford,1.3,0.6,68,24931,Bernd Leno,4-2-3-1,4-2-3-1,Stuart Attwell,26,12,18.3,0,0,0,Fulham,2025
+22-12-24,14:00,Matchweek 17,Sun,Home,D,0,0,Southampton,0.9,0.3,57,26819,Tom Cairney,4-2-3-1,3-4-1-2,Tim Robinson,15,5,20,0,0,0,Fulham,2025
+14-01-25,19:30,Matchweek 21,Tue,Away,L,2,3,West Ham,1.7,1,56,62456,Antonee Robinson,4-2-3-1,4-2-3-1,Craig Pawson,21,4,17.9,1,0,0,Fulham,2025
+18-01-25,15:00,Matchweek 22,Sat,Away,W,2,0,Leicester City,2,0.6,60,31500,Antonee Robinson,4-2-3-1,4-2-3-1,Michael Salisbury,17,2,14.1,1,0,0,Fulham,2025
+06-04-25,14:00,Matchweek 31,Sun,Home,W,3,2,Liverpool,0.7,1.5,37,27770,Antonee Robinson,4-2-3-1,4-2-3-1,Chris Kavanagh,12,6,17,0,0,0,Fulham,2025
+14-04-25,20:00,Matchweek 32,Mon,Away,L,0,1,Bournemouth,1,1.4,59,11195,Antonee Robinson,4-2-3-1,4-2-3-1,Michael Oliver,12,7,17.8,0,0,0,Fulham,2025
+20-04-25,14:00,Matchweek 33,Sun,Home,L,1,2,Chelsea,0.3,0.9,41,27712,Antonee Robinson,4-2-3-1,4-2-3-1,Anthony Taylor,6,1,19.7,1,0,0,Fulham,2025
+03-05-25,12:30,Matchweek 35,Sat,Away,L,0,1,Aston Villa,0.9,1,48,42515,Bernd Leno,4-2-3-1,4-2-3-1,Robert Jones,11,3,14.9,0,0,0,Fulham,2025
+10-05-25,15:00,Matchweek 36,Sat,Home,L,1,3,Everton,0.8,1.1,64,27653,Bernd Leno,4-2-3-1,4-2-3-1,Darren England,18,6,18.2,0,0,0,Fulham,2025
+18-05-25,15:00,Matchweek 37,Sun,Away,W,3,2,Brentford,1,2.5,49,17136,Bernd Leno,4-2-3-1,4-2-3-1,Jarred Gillett,16,7,17.7,2,0,0,Fulham,2025
+25-05-25,16:00,Matchweek 38,Sun,Home,L,0,2,Manchester City,1.3,3,47,27671,Tom Cairney,4-2-3-1,4-2-3-1,Andy Madley,13,3,14.7,0,0,0,Fulham,2025
+17-08-24,12:30,Matchweek 1,Sat,Home,L,0,2,Liverpool,0.5,2.6,38,30014,Sam Morsy,4-2-3-1,4-2-3-1,Tim Robinson,7,2,16,0,0,0,Ipswich Town,2025
+21-09-24,15:00,Matchweek 5,Sat,Away,D,1,1,Southampton,1.6,2.4,47,31117,Sam Morsy,4-2-3-1,4-2-3-1,Samuel Allison,13,6,14.1,0,0,0,Ipswich Town,2025
+29-09-24,14:00,Matchweek 6,Sun,Home,D,2,2,Aston Villa,1.2,0.8,44,29943,Sam Morsy,4-2-3-1,4-2-3-1,Stuart Attwell,15,5,18.4,0,0,0,Ipswich Town,2025
+05-10-24,15:00,Matchweek 7,Sat,Away,L,1,4,West Ham,0.6,3.6,48,62467,Sam Morsy,4-2-3-1,4-1-4-1,Anthony Taylor,9,2,17.2,0,0,0,Ipswich Town,2025
+19-10-24,15:00,Matchweek 8,Sat,Home,L,0,2,Everton,1.3,1.7,55,29862,Sam Morsy,4-2-3-1,4-2-3-1,Michael Oliver,13,2,16.6,2,0,0,Ipswich Town,2025
+26-10-24,15:00,Matchweek 9,Sat,Away,L,3,4,Brentford,1.3,4,35,17109,Conor Chaplin,4-2-3-1,4-2-3-1,Lewis Smith,11,5,17.4,0,0,0,Ipswich Town,2025
+02-11-24,15:00,Matchweek 10,Sat,Home,D,1,1,Leicester City,1,1.5,43,29874,Sam Morsy,4-2-3-1,4-2-3-1,Tim Robinson,14,2,16.9,1,0,0,Ipswich Town,2025
+30-11-24,15:00,Matchweek 13,Sat,Away,L,0,1,Nott'ham Forest,0.6,1.6,55,30237,Sam Morsy,4-2-3-1,4-2-3-1,Tony Harrington,7,2,14.9,0,0,0,Ipswich Town,2025
+08-12-24,14:00,Matchweek 15,Sun,Home,L,1,2,Bournemouth,1.3,3.2,44,29180,Sam Morsy,4-2-3-1,4-2-3-1,Michael Salisbury,18,5,18.4,0,0,0,Ipswich Town,2025
+16-01-25,19:30,Matchweek 21,Thu,Home,L,0,2,Brighton,0.3,1,47,29403,Dara O'Shea,4-2-3-1,4-1-4-1,Tony Harrington,5,3,21.3,0,0,0,Ipswich Town,2025
+25-01-25,15:00,Matchweek 23,Sat,Away,L,1,4,Liverpool,0.5,2,30,60420,Sam Morsy,4-2-3-1,4-2-3-1,Michael Salisbury,3,3,13.8,0,0,0,Ipswich Town,2025
+15-02-25,15:00,Matchweek 25,Sat,Away,D,1,1,Aston Villa,0.4,2.4,25,42510,Dara O'Shea,4-2-3-1,4-2-3-1,Robert Jones,4,3,19.6,1,0,0,Ipswich Town,2025
+15-03-25,15:00,Matchweek 29,Sat,Home,L,2,4,Nott'ham Forest,0.4,1.5,55,29878,Dara O'Shea,4-2-3-1,4-2-3-1,Michael Salisbury,11,3,21.6,1,0,0,Ipswich Town,2025
+02-04-25,19:45,Matchweek 30,Wed,Away,W,2,1,Bournemouth,1.2,1.8,37,11192,Sam Morsy,4-2-3-1,4-2-3-1,Robert Jones,10,2,16.8,0,0,0,Ipswich Town,2025
+13-04-25,14:00,Matchweek 32,Sun,Away,D,2,2,Chelsea,1.1,2.2,27,39805,Sam Morsy,4-2-3-1,4-2-3-1,Stuart Attwell,13,4,21,0,0,0,Ipswich Town,2025
+03-05-25,15:00,Matchweek 35,Sat,Away,D,2,2,Everton,0.8,0.6,42,39305,Sam Morsy,4-2-3-1,4-2-3-1,Lewis Smith,12,5,19.8,0,0,0,Ipswich Town,2025
+10-05-25,15:00,Matchweek 36,Sat,Home,L,0,1,Brentford,0.9,1.4,49,29511,Sam Morsy,4-2-3-1,4-2-3-1,Samuel Barrott,11,4,21.4,0,0,0,Ipswich Town,2025
+18-05-25,15:00,Matchweek 37,Sun,Away,L,0,2,Leicester City,1.4,0.8,50,31986,Sam Morsy,4-2-3-1,4-2-3-1,Andrew Kitchen,20,2,15.6,0,0,0,Ipswich Town,2025
+25-05-25,16:00,Matchweek 38,Sun,Home,L,1,3,West Ham,0.7,1.1,42,29771,Sam Morsy,4-2-3-1,3-1-4-2,Tim Robinson,14,4,17.7,0,0,0,Ipswich Town,2025
+14-08-21,12:30,Matchweek 1,Sat,Away,L,1,5,Manchester Utd,0.5,1.5,51,72732,Liam Cooper,4-1-4-1,4-2-3-1,Paul Tierney,10,3,21.3,0,0,0,Leeds United,2022
+21-08-21,15:00,Matchweek 2,Sat,Home,D,2,2,Everton,1.2,1.8,69,36293,Liam Cooper,3-3-3-1,4-4-1-1,Darren England,17,4,20.9,0,0,0,Leeds United,2022
+25-09-21,15:00,Matchweek 6,Sat,Home,L,1,2,West Ham,1.2,1.6,53,36417,Liam Cooper,4-1-4-1,4-2-3-1,Kevin Friend,15,5,19.5,0,0,0,Leeds United,2022
+02-10-21,15:00,Matchweek 7,Sat,Home,W,1,0,Watford,1.3,0.2,66,36261,Liam Cooper,4-1-4-1,4-2-3-1,Simon Hooper,20,3,18.8,1,0,0,Leeds United,2022
+27-11-21,17:30,Matchweek 13,Sat,Away,D,0,0,Brighton,0.6,2.1,43,31166,Liam Cooper,4-2-3-1,4-2-3-1,Craig Pawson,11,4,17.4,1,0,0,Leeds United,2022
+14-12-21,20:00,Matchweek 17,Tue,Away,L,0,7,Manchester City,0.3,3.1,37,52401,Luke Ayling,4-2-3-1,4-2-3-1,Paul Tierney,6,3,25.3,1,0,0,Leeds United,2022
+18-12-21,17:30,Matchweek 18,Sat,Home,L,1,4,Arsenal,1.6,3.5,51,36166,Luke Ayling,4-2-3-1,4-2-3-1,Andre Marriner,8,1,24.8,0,1,1,Leeds United,2022
+16-01-22,14:00,Matchweek 22,Sun,Away,W,3,2,West Ham,2.2,2.4,52,59951,Luke Ayling,4-1-4-1,4-2-3-1,Mike Dean,18,5,16.8,2,0,0,Leeds United,2022
+20-02-22,14:00,Matchweek 26,Sun,Home,L,2,4,Manchester Utd,1.8,2.2,54,36715,Luke Ayling,4-2-3-1,4-2-3-1,Paul Tierney,16,6,19.3,0,0,0,Leeds United,2022
+10-03-22,19:45,Matchweek 20,Thu,Home,L,0,3,Aston Villa,0.2,1.5,51,36400,Luke Ayling,4-2-3-1,4-3-1-2,Simon Hooper,4,1,22.5,0,0,0,Leeds United,2022
+02-04-22,15:00,Matchweek 31,Sat,Home,D,1,1,Southampton,1.2,1.4,56,36580,Liam Cooper,4-2-3-1,4-3-1-2,Anthony Taylor,12,3,17.8,0,0,0,Leeds United,2022
+08-05-22,14:00,Matchweek 36,Sun,Away,L,1,2,Arsenal,0.3,2,36,60108,Luke Ayling,4-2-3-1,4-2-3-1,Chris Kavanagh,3,2,11,0,0,0,Leeds United,2022
+06-08-22,15:00,Matchweek 1,Sat,Home,W,2,1,Wolves,0.8,1.3,40,36347,Patrick Bamford,4-2-3-1,4-2-3-1,Robert Jones,12,4,18.6,1,0,0,Leeds United,2023
+20-10-22,20:15,Matchweek 12,Thu,Away,L,0,2,Leicester City,1.3,0.8,54,30814,Patrick Bamford,4-2-3-1,4-1-4-1,Peter Bankes,14,2,18.3,0,0,0,Leeds United,2023
+23-10-22,14:00,Matchweek 13,Sun,Home,L,2,3,Fulham,1.6,1.8,57,36447,Liam Cooper,4-2-3-1,4-2-3-1,Anthony Taylor,14,5,16.3,0,0,0,Leeds United,2023
+29-10-22,19:45,Matchweek 14,Sat,Away,W,2,1,Liverpool,1.8,1.7,32,53274,Liam Cooper,4-2-3-1,4-1-2-1-2,Michael Oliver,14,6,19.4,3,0,0,Leeds United,2023
+05-02-23,14:00,Matchweek 22,Sun,Away,L,0,1,Nott'ham Forest,0.9,0.4,70,29363,Liam Cooper,4-2-3-1,4-3-1-2,Robert Jones,10,4,17.1,0,0,0,Leeds United,2023
+08-02-23,20:00,Matchweek 8,Wed,Away,D,2,2,Manchester Utd,0.6,2,34,73456,Luke Ayling,4-2-3-1,4-2-3-1,Simon Hooper,8,2,18.4,1,0,0,Leeds United,2023
+12-02-23,14:00,Matchweek 23,Sun,Home,L,0,2,Manchester Utd,1.8,1.1,34,36919,Luke Ayling,4-2-3-1,4-2-3-1,Paul Tierney,16,6,11.6,0,0,0,Leeds United,2023
+11-03-23,15:00,Matchweek 27,Sat,Home,D,2,2,Brighton,0.9,2.7,38,36471,Luke Ayling,4-2-3-1,4-2-3-1,Paul Tierney,12,4,19.7,0,0,0,Leeds United,2023
+04-04-23,19:45,Matchweek 7,Tue,Home,W,2,1,Nott'ham Forest,1.8,0.8,61,36740,Luke Ayling,4-2-3-1,4-3-2-1,Robert Jones,21,6,17.3,0,0,0,Leeds United,2023
+22-04-23,12:30,Matchweek 32,Sat,Away,L,1,2,Fulham,0.8,1.7,50,24356,Liam Cooper,4-2-3-1,4-2-3-1,Peter Bankes,10,2,16.6,1,0,0,Leeds United,2023
+25-04-23,20:00,Matchweek 33,Tue,Home,D,1,1,Leicester City,1.5,2.1,41,36666,Liam Cooper,4-2-3-1,4-2-3-1,Paul Tierney,13,3,14.9,0,0,0,Leeds United,2023
+06-05-23,15:00,Matchweek 35,Sat,Away,L,1,2,Manchester City,0.2,2.6,20,53406,Luke Ayling,4-2-3-1,3-2-4-1,Andy Madley,4,2,12.1,0,0,0,Leeds United,2023
+23-08-21,20:00,Matchweek 2,Mon,Away,L,1,4,West Ham,0.6,2.3,48,59901,Kasper Schmeichel,4-2-3-1,4-2-3-1,Michael Oliver,5,1,14.3,0,0,0,Leicester City,2022
+16-10-21,15:00,Matchweek 8,Sat,Home,W,4,2,Manchester Utd,2.4,1.2,49,32219,Kasper Schmeichel,3-4-1-2,4-2-3-1,Craig Pawson,22,11,18.4,1,0,0,Leicester City,2022
+30-10-21,12:30,Matchweek 10,Sat,Home,L,0,2,Arsenal,1.3,0.7,64,32209,Kasper Schmeichel,3-4-1-2,4-4-1-1,Michael Oliver,16,8,17.3,2,0,0,Leicester City,2022
+28-11-21,14:00,Matchweek 13,Sun,Home,W,4,2,Watford,2.1,2.8,56,32020,Kasper Schmeichel,4-2-3-1,4-1-4-1,Andy Madley,18,8,14.6,0,0,0,Leicester City,2022
+23-01-22,14:00,Matchweek 23,Sun,Home,D,1,1,Brighton,1.4,1.1,44,31231,Kasper Schmeichel,4-2-3-1,4-1-2-1-2,Martin Atkinson,15,5,19.8,1,0,0,Leicester City,2022
+13-03-22,16:30,Matchweek 29,Sun,Away,L,0,2,Arsenal,0.4,2.4,54,60111,Kasper Schmeichel,4-2-3-1,4-2-3-1,Anthony Taylor,6,3,15.1,0,0,0,Leicester City,2022
+02-04-22,17:30,Matchweek 31,Sat,Away,D,1,1,Manchester Utd,0.8,0.9,46,73444,Kasper Schmeichel,4-2-3-1,4-2-3-1,Andre Marriner,11,3,16.7,0,0,0,Leicester City,2022
+10-04-22,14:00,Matchweek 32,Sun,Home,W,2,1,Crystal Palace,1,1.4,51,31896,Kasper Schmeichel,4-2-3-1,4-2-3-1,Robert Jones,12,3,21.1,2,0,0,Leicester City,2022
+23-04-22,15:00,Matchweek 34,Sat,Home,D,0,0,Aston Villa,0.3,0.9,64,32185,Kasper Schmeichel,4-1-4-1,4-3-2-1,Andy Madley,5,2,24.2,2,0,0,Leicester City,2022
+11-05-22,19:45,Matchweek 21,Wed,Home,W,3,0,Norwich City,2,1.1,65,38092,Kasper Schmeichel,4-2-3-1,4-1-4-1,Simon Hooper,20,8,18.5,0,0,0,Leicester City,2022
+20-08-22,15:00,Matchweek 3,Sat,Home,L,1,2,Southampton,0.3,0.9,62,30850,Jonny Evans,4-1-4-1,4-2-3-1,Michael Salisbury,6,1,17.8,1,0,0,Leicester City,2023
+01-09-22,20:00,Matchweek 5,Thu,Home,L,0,1,Manchester Utd,0.7,1.5,53,32226,Jonny Evans,4-1-4-1,4-2-3-1,Craig Pawson,10,2,23.5,2,0,0,Leicester City,2023
+03-10-22,20:00,Matchweek 9,Mon,Home,W,4,0,Nott'ham Forest,1.3,1.1,51,32202,Jonny Evans,4-1-4-1,4-2-3-1,Robert Jones,17,7,17.7,1,0,0,Leicester City,2023
+20-10-22,20:15,Matchweek 12,Thu,Home,W,2,0,Leeds United,0.8,1.3,46,30814,Youri Tielemans,4-1-4-1,4-2-3-1,Peter Bankes,5,1,17.7,0,0,0,Leicester City,2023
+23-10-22,14:00,Matchweek 13,Sun,Away,W,4,0,Wolves,0.9,2.1,40,31425,Youri Tielemans,4-1-4-1,4-2-3-1,Michael Oliver,5,4,14.7,0,0,0,Leicester City,2023
+12-11-22,15:00,Matchweek 16,Sat,Away,W,2,0,West Ham,1.8,1.4,46,62459,Youri Tielemans,4-1-4-1,4-2-3-1,Jarred Gillett,8,5,21.3,0,0,1,Leicester City,2023
+03-01-23,19:45,Matchweek 19,Tue,Home,L,0,1,Fulham,1.7,1.7,61,30813,Youri Tielemans,4-2-3-1,4-2-3-1,Darren Bond,15,6,18.9,1,0,0,Leicester City,2023
+14-01-23,15:00,Matchweek 20,Sat,Away,L,0,2,Nott'ham Forest,1,2.4,61,29301,Marc Albrighton,4-2-3-1,4-3-1-2,Paul Tierney,6,1,18,0,0,0,Leicester City,2023
+19-02-23,14:00,Matchweek 24,Sun,Away,L,0,3,Manchester Utd,1.6,4.4,43,73578,James Maddison,4-2-3-1,4-2-3-1,Stuart Attwell,19,3,19,1,0,0,Leicester City,2023
+04-03-23,17:30,Matchweek 26,Sat,Away,L,0,1,Southampton,1.9,1.4,65,30139,James Maddison,4-2-3-1,4-2-3-1,Robert Jones,11,0,15.8,0,0,0,Leicester City,2023
+08-04-23,15:00,Matchweek 30,Sat,Home,L,0,1,Bournemouth,0.6,1.9,51,32094,James Maddison,4-2-3-1,4-2-3-1,David Coote,14,4,16.9,0,0,0,Leicester City,2023
+25-04-23,20:00,Matchweek 33,Tue,Away,D,1,1,Leeds United,2.1,1.5,59,36666,Youri Tielemans,4-2-3-1,4-2-3-1,Paul Tierney,15,3,13.4,1,0,0,Leicester City,2023
+08-05-23,15:00,Matchweek 35,Mon,Away,L,3,5,Fulham,2.8,1.6,43,24442,Youri Tielemans,4-2-3-1,4-2-3-1,Robert Jones,16,7,20.9,2,1,2,Leicester City,2023
+28-05-23,16:30,Matchweek 38,Sun,Home,W,2,1,West Ham,1.4,1.4,48,32183,Jonny Evans,4-2-3-1,4-2-3-1,Simon Hooper,13,4,17.5,0,0,0,Leicester City,2023
+24-08-24,15:00,Matchweek 2,Sat,Away,L,1,2,Fulham,0.6,1.8,46,25401,Jamie Vardy,4-2-3-1,4-2-3-1,Darren Bond,10,4,22.5,1,0,0,Leicester City,2025
+21-09-24,15:00,Matchweek 5,Sat,Home,D,1,1,Everton,0.7,1.1,58,31765,Jamie Vardy,4-2-3-1,4-2-3-1,Darren England,12,2,16,0,0,0,Leicester City,2025
+05-10-24,15:00,Matchweek 7,Sat,Home,W,1,0,Bournemouth,0.8,2.1,45,31706,Jamie Vardy,4-2-3-1,4-2-3-1,Darren Bond,6,2,18.8,0,0,0,Leicester City,2025
+25-10-24,20:00,Matchweek 9,Fri,Home,L,1,3,Nott'ham Forest,0.8,1.7,65,31879,Jamie Vardy,4-2-3-1,4-2-3-1,Craig Pawson,11,1,21.5,0,0,0,Leicester City,2025
+02-11-24,15:00,Matchweek 10,Sat,Away,D,1,1,Ipswich Town,1.5,1,57,29874,Jamie Vardy,4-2-3-1,4-2-3-1,Tim Robinson,20,5,16.7,0,0,0,Leicester City,2025
+23-11-24,12:30,Matchweek 12,Sat,Home,L,1,2,Chelsea,1.1,2.7,37,31880,Jamie Vardy,4-4-1-1,4-2-3-1,Andy Madley,3,0,18.8,0,1,1,Leicester City,2025
+03-12-24,20:15,Matchweek 14,Tue,Home,W,3,1,West Ham,1.7,3,39,30947,Jamie Vardy,4-2-3-1,4-2-3-1,Joshua Smith,8,6,12.7,0,0,0,Leicester City,2025
+08-12-24,14:00,Matchweek 15,Sun,Home,D,2,2,Brighton,1.3,1.5,56,31647,Jamie Vardy,4-2-3-1,4-2-3-1,Stuart Attwell,10,3,14.5,1,0,0,Leicester City,2025
+26-12-24,20:00,Matchweek 18,Thu,Away,L,1,3,Liverpool,0.3,2,32,60300,Conor Coady,4-2-3-1,4-2-3-1,Darren Bond,4,1,16.2,0,0,0,Leicester City,2025
+29-12-24,14:30,Matchweek 19,Sun,Home,L,0,2,Manchester City,1.3,1.3,53,32057,Jamie Vardy,4-2-3-1,4-1-4-1,Michael Oliver,11,3,12.9,0,0,0,Leicester City,2025
+04-01-25,15:00,Matchweek 20,Sat,Away,L,1,2,Aston Villa,0.4,1.4,40,42386,Jamie Vardy,4-2-3-1,4-2-3-1,Jarred Gillett,4,2,12.5,0,0,0,Leicester City,2025
+18-01-25,15:00,Matchweek 22,Sat,Home,L,0,2,Fulham,0.6,2,40,31500,Jamie Vardy,4-2-3-1,4-2-3-1,Michael Salisbury,8,4,16.3,0,0,0,Leicester City,2025
+01-02-25,15:00,Matchweek 24,Sat,Away,L,0,4,Everton,0.3,2.5,52,39376,Jamie Vardy,4-2-3-1,4-2-3-1,Darren Bond,9,1,18.1,1,0,0,Leicester City,2025
+21-02-25,20:00,Matchweek 26,Fri,Home,L,0,4,Brentford,0.5,1.5,48,31077,Jamie Vardy,4-2-3-1,4-2-3-1,Tony Harrington,8,3,17.1,0,0,0,Leicester City,2025
+12-04-25,15:00,Matchweek 32,Sat,Away,D,2,2,Brighton,1.5,3.8,41,31150,Jamie Vardy,4-2-3-1,4-1-4-1,Darren Bond,15,6,13.7,0,0,0,Leicester City,2025
+20-04-25,16:30,Matchweek 33,Sun,Home,L,0,1,Liverpool,0.3,2.5,42,30402,Jamie Vardy,4-2-3-1,4-2-3-1,Stuart Attwell,5,0,18.7,0,0,0,Leicester City,2025
+11-05-25,14:15,Matchweek 36,Sun,Away,D,2,2,Nott'ham Forest,1.1,1.3,45,30245,Jamie Vardy,4-2-3-1,4-2-3-1,Tony Harrington,10,6,13.7,0,0,0,Leicester City,2025
+18-05-25,15:00,Matchweek 37,Sun,Home,W,2,0,Ipswich Town,0.8,1.4,50,31986,Jamie Vardy,4-2-3-1,4-2-3-1,Andrew Kitchen,9,3,14.4,0,0,0,Leicester City,2025
+25-05-25,16:00,Matchweek 38,Sun,Away,L,0,2,Bournemouth,0.3,1.6,37,11238,Conor Coady,4-2-3-1,4-2-3-1,Lewis Smith,3,0,18.9,0,0,0,Leicester City,2025
+29-10-22,19:45,Matchweek 14,Sat,Home,L,1,2,Leeds United,1.7,1.8,68,53274,Virgil van Dijk,4-1-2-1-2,4-2-3-1,Michael Oliver,22,10,16.4,0,0,0,Liverpool,2023
+14-01-23,15:00,Matchweek 20,Sat,Away,L,0,3,Brighton,1,1.9,39,31645,Jordan Henderson,4-1-2-1-2,4-2-3-1,Darren England,6,2,12.8,0,0,0,Liverpool,2023
+17-08-24,12:30,Matchweek 1,Sat,Away,W,2,0,Ipswich Town,2.6,0.5,62,30014,Virgil van Dijk,4-2-3-1,4-2-3-1,Tim Robinson,18,5,14.8,0,0,0,Liverpool,2025
+01-09-24,16:00,Matchweek 3,Sun,Away,W,3,0,Manchester Utd,1.8,1.4,47,73738,Virgil van Dijk,4-2-3-1,4-2-3-1,Anthony Taylor,11,3,13.4,0,0,0,Liverpool,2025
+14-09-24,15:00,Matchweek 4,Sat,Home,L,0,1,Nott'ham Forest,0.9,0.4,68,60344,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Oliver,14,5,14.9,0,0,0,Liverpool,2025
+21-09-24,15:00,Matchweek 5,Sat,Home,W,3,0,Bournemouth,2,1.1,58,60347,Virgil van Dijk,4-2-3-1,4-2-3-1,Tony Harrington,19,12,16.6,0,0,0,Liverpool,2025
+28-09-24,17:30,Matchweek 6,Sat,Away,W,2,1,Wolves,2.5,0.6,55,31413,Virgil van Dijk,4-2-3-1,4-1-4-1,Anthony Taylor,9,5,18,1,1,1,Liverpool,2025
+20-10-24,16:30,Matchweek 8,Sun,Home,W,2,1,Chelsea,1.9,1,43,60277,Virgil van Dijk,4-2-3-1,4-2-3-1,John Brooks,8,4,22.7,1,1,1,Liverpool,2025
+09-11-24,20:00,Matchweek 11,Sat,Home,W,2,0,Aston Villa,2,1.2,62,60292,Virgil van Dijk,4-2-3-1,4-2-3-1,David Coote,14,5,16.1,0,0,0,Liverpool,2025
+01-12-24,16:00,Matchweek 13,Sun,Home,W,2,0,Manchester City,3.4,0.8,44,60248,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,17,6,17.5,0,1,1,Liverpool,2025
+22-12-24,16:30,Matchweek 17,Sun,Away,W,6,3,Tottenham,5.6,1.3,48,61439,Virgil van Dijk,4-2-3-1,4-2-3-1,Samuel Barrott,24,11,13.3,0,0,0,Liverpool,2025
+26-12-24,20:00,Matchweek 18,Thu,Home,W,3,1,Leicester City,2,0.3,68,60300,Virgil van Dijk,4-2-3-1,4-2-3-1,Darren Bond,19,7,15.3,0,0,0,Liverpool,2025
+29-12-24,17:15,Matchweek 19,Sun,Away,W,5,0,West Ham,3.1,0.4,54,62476,Virgil van Dijk,4-2-3-1,4-2-3-1,Anthony Taylor,22,13,15.8,0,0,0,Liverpool,2025
+14-01-25,20:00,Matchweek 21,Tue,Away,D,1,1,Nott'ham Forest,2,0.3,70,30249,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,23,6,17,0,0,0,Liverpool,2025
+18-01-25,15:00,Matchweek 22,Sat,Away,W,2,0,Brentford,3.4,0.7,60,17215,Virgil van Dijk,4-2-3-1,4-2-3-1,Andy Madley,37,8,15.4,0,0,0,Liverpool,2025
+25-01-25,15:00,Matchweek 23,Sat,Home,W,4,1,Ipswich Town,2,0.5,70,60420,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Salisbury,16,6,17.8,0,0,0,Liverpool,2025
+01-02-25,15:00,Matchweek 24,Sat,Away,W,2,0,Bournemouth,2.5,1.6,51,11239,Virgil van Dijk,4-2-3-1,4-2-3-1,Darren England,18,6,18.5,0,1,1,Liverpool,2025
+12-02-25,19:30,Matchweek 15,Wed,Away,D,2,2,Everton,0.6,1,63,39280,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Oliver,6,4,15.4,0,0,0,Liverpool,2025
+19-02-25,19:30,Matchweek 29,Wed,Away,D,2,2,Aston Villa,2.5,0.6,48,41910,Virgil van Dijk,4-2-3-1,4-2-3-1,Craig Pawson,17,3,14.2,0,0,0,Liverpool,2025
+23-02-25,16:30,Matchweek 26,Sun,Away,W,2,0,Manchester City,0.7,0.6,34,52803,Virgil van Dijk,4-2-2-2,4-1-4-1,Anthony Taylor,8,4,16.4,0,0,0,Liverpool,2025
+26-02-25,20:15,Matchweek 27,Wed,Home,W,2,0,Newcastle Utd,1.7,0.2,61,60374,Virgil van Dijk,4-2-3-1,4-2-3-1,Stuart Attwell,12,3,16.2,0,0,0,Liverpool,2025
+02-04-25,20:00,Matchweek 30,Wed,Home,W,1,0,Everton,1.5,0.9,73,60457,Virgil van Dijk,4-2-3-1,4-2-3-1,Samuel Barrott,17,3,17.2,1,0,0,Liverpool,2025
+06-04-25,14:00,Matchweek 31,Sun,Away,L,2,3,Fulham,1.5,0.7,63,27770,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,14,6,16.4,0,0,0,Liverpool,2025
+20-04-25,16:30,Matchweek 33,Sun,Away,W,1,0,Leicester City,2.5,0.3,58,30402,Virgil van Dijk,4-2-3-1,4-2-3-1,Stuart Attwell,28,8,12.6,1,0,0,Liverpool,2025
+04-05-25,16:30,Matchweek 35,Sun,Away,L,1,3,Chelsea,1,3.1,64,39829,Virgil van Dijk,4-2-3-1,4-2-3-1,Simon Hooper,11,2,13.5,1,0,0,Liverpool,2025
+19-05-25,20:00,Matchweek 37,Mon,Away,L,2,3,Brighton,2.2,2.2,51,31611,Mohamed Salah,4-2-3-1,4-2-3-1,Andy Madley,18,5,16.1,1,0,0,Liverpool,2025
+14-12-21,20:00,Matchweek 17,Tue,Home,W,7,0,Leeds United,3.1,0.3,63,52401,Rúben Dias,4-2-3-1,4-2-3-1,Paul Tierney,31,15,17.3,2,0,0,Manchester City,2022
+01-01-22,12:30,Matchweek 21,Sat,Away,W,2,1,Arsenal,2,0.8,71,59757,Rúben Dias,4-2-3-1,4-2-3-1,Stuart Attwell,14,1,18.7,0,1,1,Manchester City,2022
+05-01-23,20:00,Matchweek 19,Thu,Away,W,1,0,Chelsea,2,0.4,52,39998,İlkay Gündoğan,3-2-4-1,4-2-3-1,Paul Tierney,12,3,16,0,0,0,Manchester City,2023
+18-02-23,15:00,Matchweek 24,Sat,Away,D,1,1,Nott'ham Forest,2.4,0.9,73,29365,İlkay Gündoğan,3-2-4-1,4-3-2-1,Graham Scott,23,6,18,2,0,0,Manchester City,2023
+30-04-23,14:00,Matchweek 34,Sun,Away,W,2,1,Fulham,2.5,0.2,62,24498,İlkay Gündoğan,3-2-4-1,4-2-3-1,Simon Hooper,11,8,14.1,0,1,1,Manchester City,2023
+03-05-23,20:00,Matchweek 28,Wed,Home,W,3,0,West Ham,2.3,0.4,69,53305,Kyle Walker,3-2-4-1,4-2-3-1,John Brooks,16,7,16.3,0,0,0,Manchester City,2023
+06-05-23,15:00,Matchweek 35,Sat,Home,W,2,1,Leeds United,2.6,0.2,80,53406,İlkay Gündoğan,3-2-4-1,4-2-3-1,Andy Madley,17,6,18.7,2,0,1,Manchester City,2023
+14-05-23,14:00,Matchweek 36,Sun,Away,W,3,0,Everton,0.8,1.6,63,39376,İlkay Gündoğan,4-2-3-1,4-2-3-1,Anthony Taylor,9,4,19.3,2,0,0,Manchester City,2023
+21-05-23,16:00,Matchweek 37,Sun,Home,W,1,0,Chelsea,1.2,1.2,64,53490,Kyle Walker,3-4-3-1,3-4-1-2,Michael Oliver,15,2,18.8,0,0,0,Manchester City,2023
+16-09-23,15:00,Matchweek 5,Sat,Away,W,3,1,West Ham,3.6,0.9,68,62475,Kyle Walker,4-2-3-1,4-2-3-1,Andy Madley,29,13,16.4,1,0,0,Manchester City,2024
+21-10-23,15:00,Matchweek 9,Sat,Home,W,2,1,Brighton,0.8,0.8,55,53466,Kyle Walker,3-2-4-1,4-2-3-1,Robert Jones,10,5,18.8,1,0,0,Manchester City,2024
+29-10-23,15:30,Matchweek 10,Sun,Away,W,3,0,Manchester Utd,4,0.9,60,73502,Kyle Walker,4-2-3-1,4-2-3-1,Paul Tierney,20,9,17.2,2,1,1,Manchester City,2024
+12-11-23,16:30,Matchweek 12,Sun,Away,D,4,4,Chelsea,2.9,2.9,55,39532,Kyle Walker,3-2-4-1,4-2-3-1,Anthony Taylor,14,9,16.6,1,1,1,Manchester City,2024
+03-12-23,16:30,Matchweek 14,Sun,Home,D,3,3,Tottenham,2.6,0.5,55,53473,Kyle Walker,3-2-4-1,4-2-3-1,Simon Hooper,17,4,13.4,0,0,0,Manchester City,2024
+06-12-23,20:15,Matchweek 15,Wed,Away,L,0,1,Aston Villa,0.6,2.3,54,41421,Kyle Walker,3-2-4-1,4-4-1-1,John Brooks,2,2,7.4,0,0,0,Manchester City,2024
+27-12-23,20:15,Matchweek 19,Wed,Away,W,3,1,Everton,2.4,1,72,39327,Kyle Walker,4-2-3-1,4-2-3-1,John Brooks,22,8,19.5,1,1,1,Manchester City,2024
+10-02-24,12:30,Matchweek 24,Sat,Home,W,2,0,Everton,1.6,0.3,72,52187,Rúben Dias,4-1-4-1,4-2-3-1,John Brooks,19,3,17.4,0,0,0,Manchester City,2024
+17-02-24,17:30,Matchweek 25,Sat,Home,D,1,1,Chelsea,2.6,1.4,70,52178,Kyle Walker,4-1-4-1,4-2-3-1,Andy Madley,31,5,15.9,1,0,0,Manchester City,2024
+24-02-24,17:30,Matchweek 26,Sat,Away,W,1,0,Bournemouth,1.6,0.9,62,11184,Rúben Dias,3-2-4-1,4-2-3-1,Jarred Gillett,15,6,15.5,1,0,0,Manchester City,2024
+03-03-24,15:30,Matchweek 27,Sun,Home,W,3,1,Manchester Utd,3.3,0.2,73,53514,Kyle Walker,3-2-4-1,4-2-4-0,Andy Madley,27,8,17.7,1,0,0,Manchester City,2024
+03-04-24,20:15,Matchweek 31,Wed,Home,W,4,1,Aston Villa,3.4,0.8,67,53422,Rúben Dias,4-2-3-1,4-2-3-1,Darren England,25,11,15.9,2,0,0,Manchester City,2024
+25-04-24,20:00,Matchweek 29,Thu,Away,W,4,0,Brighton,1.4,0.6,64,31596,Kyle Walker,4-1-4-1,4-2-3-1,Jarred Gillett,14,6,17,1,0,0,Manchester City,2024
+11-05-24,12:30,Matchweek 37,Sat,Away,W,4,0,Fulham,3.2,0.1,64,24418,Kevin De Bruyne,4-2-3-1,4-2-3-1,Anthony Taylor,15,8,17.6,0,1,1,Manchester City,2024
+14-05-24,20:00,Matchweek 34,Tue,Away,W,2,0,Tottenham,2.4,1.7,47,61065,Kyle Walker,4-2-3-1,4-3-1-2,Chris Kavanagh,7,4,14.5,0,1,1,Manchester City,2024
+18-08-24,16:30,Matchweek 1,Sun,Away,W,2,0,Chelsea,0.8,1,52,39818,Kevin De Bruyne,3-2-4-1,4-2-3-1,Anthony Taylor,11,5,19.1,0,0,0,Manchester City,2025
+31-08-24,17:30,Matchweek 3,Sat,Away,W,3,1,West Ham,3,0.7,67,62469,Kevin De Bruyne,3-2-4-1,4-2-3-1,Michael Oliver,23,8,15,1,0,0,Manchester City,2025
+02-11-24,15:00,Matchweek 10,Sat,Away,L,1,2,Bournemouth,1.6,2,64,11231,Kyle Walker,4-1-4-1,4-2-3-1,Michael Oliver,18,4,14.5,0,0,0,Manchester City,2025
+01-12-24,16:00,Matchweek 13,Sun,Away,L,0,2,Liverpool,0.8,3.4,56,60248,Kyle Walker,4-2-3-1,4-2-3-1,Chris Kavanagh,8,2,16.2,0,0,0,Manchester City,2025
+04-12-24,19:30,Matchweek 14,Wed,Home,W,3,0,Nott'ham Forest,2.4,1,66,51764,Kevin De Bruyne,4-2-3-1,4-2-3-1,Michael Oliver,17,6,15.2,1,0,0,Manchester City,2025
+21-12-24,12:30,Matchweek 17,Sat,Away,L,1,2,Aston Villa,1,1.6,56,42345,Bernardo Silva,4-2-3-1,4-2-3-1,Peter Bankes,12,6,18.4,0,0,0,Manchester City,2025
+29-12-24,14:30,Matchweek 19,Sun,Away,W,2,0,Leicester City,1.3,1.3,47,32057,Kevin De Bruyne,4-1-4-1,4-2-3-1,Michael Oliver,14,5,18.3,1,0,0,Manchester City,2025
+04-01-25,15:00,Matchweek 20,Sat,Home,W,4,1,West Ham,1.9,1.4,56,52737,Kevin De Bruyne,4-1-4-1,4-2-3-1,Michael Salisbury,10,7,16.6,0,0,0,Manchester City,2025
+23-02-25,16:30,Matchweek 26,Sun,Home,L,0,2,Liverpool,0.6,0.7,66,52803,Kevin De Bruyne,4-1-4-1,4-2-2-2,Anthony Taylor,16,5,21.4,1,0,0,Manchester City,2025
+08-03-25,12:30,Matchweek 28,Sat,Away,L,0,1,Nott'ham Forest,0.9,0.7,69,30252,Rúben Dias,4-1-4-1,4-2-3-1,Chris Kavanagh,14,3,20.3,1,0,0,Manchester City,2025
+15-03-25,15:00,Matchweek 29,Sat,Home,D,2,2,Brighton,1.7,2,60,52471,Rúben Dias,4-2-3-1,4-2-3-1,Simon Hooper,10,2,16.1,0,1,1,Manchester City,2025
+19-04-25,15:00,Matchweek 33,Sat,Away,W,2,0,Everton,2,0.9,67,39332,Kevin De Bruyne,4-2-3-1,4-2-3-1,Simon Hooper,12,6,15.6,0,0,0,Manchester City,2025
+22-04-25,20:00,Matchweek 34,Tue,Home,W,2,1,Aston Villa,1.3,1.8,61,51834,Kevin De Bruyne,4-1-4-1,4-2-3-1,Craig Pawson,14,6,14.4,0,0,0,Manchester City,2025
+20-05-25,20:00,Matchweek 37,Tue,Home,W,3,1,Bournemouth,1.5,1.1,57,52487,Kevin De Bruyne,4-2-3-1,4-2-3-1,Thomas Bramall,12,5,20.7,1,0,0,Manchester City,2025
+25-05-25,16:00,Matchweek 38,Sun,Away,W,2,0,Fulham,3,1.3,53,27671,Rúben Dias,4-2-3-1,4-2-3-1,Andy Madley,19,4,15.2,1,1,1,Manchester City,2025
+14-08-21,12:30,Matchweek 1,Sat,Home,W,5,1,Leeds United,1.5,0.5,49,72732,Harry Maguire,4-2-3-1,4-1-4-1,Paul Tierney,16,8,18.2,0,0,0,Manchester United,2022
+02-10-21,12:30,Matchweek 7,Sat,Home,D,1,1,Everton,1,1.3,72,73128,Bruno Fernandes,4-2-3-1,4-4-1-1,Michael Oliver,13,6,15.1,0,0,0,Manchester United,2022
+16-10-21,15:00,Matchweek 8,Sat,Away,L,2,4,Leicester City,1.2,2.4,51,32219,Harry Maguire,4-2-3-1,3-4-1-2,Craig Pawson,18,6,21,0,0,0,Manchester United,2022
+20-11-21,15:00,Matchweek 12,Sat,Away,L,1,4,Watford,1.4,2.7,61,21087,Harry Maguire,4-2-3-1,4-1-4-1,Jonathan Moss,9,3,14.9,0,0,0,Manchester United,2022
+02-12-21,20:15,Matchweek 14,Thu,Home,W,3,2,Arsenal,1.9,1.4,44,73123,Harry Maguire,4-2-3-1,4-4-1-1,Martin Atkinson,13,9,19.7,0,1,1,Manchester United,2022
+22-01-22,15:00,Matchweek 23,Sat,Home,W,1,0,West Ham,1.9,0.3,57,73130,Harry Maguire,4-2-3-1,4-2-3-1,Jonathan Moss,18,3,18.3,1,0,0,Manchester United,2022
+15-02-22,20:15,Matchweek 18,Tue,Home,W,2,0,Brighton,1.7,0.7,50,73012,Harry Maguire,4-2-3-1,4-1-2-1-2,Peter Bankes,19,7,19.7,2,0,0,Manchester United,2022
+20-02-22,14:00,Matchweek 26,Sun,Away,W,4,2,Leeds United,2.2,1.8,46,36715,Harry Maguire,4-2-3-1,4-2-3-1,Paul Tierney,15,9,14.3,0,0,0,Manchester United,2022
+02-04-22,17:30,Matchweek 31,Sat,Home,D,1,1,Leicester City,0.9,0.8,54,73444,Harry Maguire,4-2-3-1,4-2-3-1,Andre Marriner,11,5,14.7,0,0,0,Manchester United,2022
+23-04-22,12:30,Matchweek 34,Sat,Away,L,1,3,Arsenal,1.8,2.3,46,60223,Bruno Fernandes,4-2-3-1,4-2-3-1,Craig Pawson,13,5,18.1,0,0,1,Manchester United,2022
+28-04-22,19:45,Matchweek 37,Thu,Home,D,1,1,Chelsea,0.5,1.9,36,73564,Bruno Fernandes,4-2-3-1,3-4-1-2,Mike Dean,6,3,15.9,0,0,0,Manchester United,2022
+27-08-22,12:30,Matchweek 4,Sat,Away,W,1,0,Southampton,1.1,1.4,51,31196,Bruno Fernandes,4-2-3-1,4-2-3-1,Andy Madley,11,4,15.5,1,0,0,Manchester United,2023
+01-09-22,20:00,Matchweek 5,Thu,Away,W,1,0,Leicester City,1.5,0.7,47,32226,Bruno Fernandes,4-2-3-1,4-1-4-1,Craig Pawson,9,2,16.8,0,0,0,Manchester United,2023
+30-10-22,16:15,Matchweek 14,Sun,Home,W,1,0,West Ham,1.2,1.1,53,73682,Harry Maguire,4-2-3-1,4-2-3-1,Chris Kavanagh,16,3,18.1,0,0,0,Manchester United,2023
+06-11-22,14:00,Matchweek 15,Sun,Away,L,1,3,Aston Villa,0.5,0.6,58,42058,Cristiano Ronaldo,4-2-3-1,4-2-2-2,Anthony Taylor,8,3,19.7,1,0,0,Manchester United,2023
+13-11-22,16:30,Matchweek 16,Sun,Away,W,2,1,Fulham,2.5,1.4,47,24246,Bruno Fernandes,4-2-3-1,4-2-3-1,Paul Tierney,14,9,17.7,0,0,0,Manchester United,2023
+31-12-22,12:30,Matchweek 18,Sat,Away,W,1,0,Wolves,2,0.7,54,31658,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,16,6,14.9,1,0,0,Manchester United,2023
+18-01-23,20:00,Matchweek 7,Wed,Away,D,1,1,Crystal Palace,2.1,0.5,60,23343,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,15,4,19.5,1,0,0,Manchester United,2023
+04-02-23,15:00,Matchweek 22,Sat,Home,W,2,1,Crystal Palace,2,1.3,52,73420,Bruno Fernandes,4-2-3-1,4-2-3-1,Andre Marriner,13,4,16.4,0,1,1,Manchester United,2023
+08-02-23,20:00,Matchweek 8,Wed,Home,D,2,2,Leeds United,2,0.6,66,73456,Bruno Fernandes,4-2-3-1,4-2-3-1,Simon Hooper,24,6,16.7,0,0,0,Manchester United,2023
+12-02-23,14:00,Matchweek 23,Sun,Away,W,2,0,Leeds United,1.1,1.8,66,36919,Harry Maguire,4-2-3-1,4-2-3-1,Paul Tierney,11,5,16.4,0,0,0,Manchester United,2023
+19-02-23,14:00,Matchweek 24,Sun,Home,W,3,0,Leicester City,4.4,1.6,57,73578,Bruno Fernandes,4-2-3-1,4-2-3-1,Stuart Attwell,26,8,15.5,1,0,0,Manchester United,2023
+12-03-23,14:00,Matchweek 27,Sun,Home,D,0,0,Southampton,0.8,1,47,73439,Bruno Fernandes,4-1-4-1,4-2-3-1,Anthony Taylor,10,4,15.4,0,0,0,Manchester United,2023
+16-04-23,16:30,Matchweek 31,Sun,Away,W,2,0,Nott'ham Forest,3.5,0.7,68,29435,Harry Maguire,4-2-3-1,3-4-1-2,Simon Hooper,22,7,15.4,1,0,0,Manchester United,2023
+30-04-23,14:00,Matchweek 34,Sun,Home,W,1,0,Aston Villa,1.2,0.6,57,73592,Bruno Fernandes,4-1-4-1,4-2-3-1,Jarred Gillett,14,6,19,0,0,0,Manchester United,2023
+07-05-23,19:00,Matchweek 35,Sun,Away,L,0,1,West Ham,1.2,1.3,65,62477,Bruno Fernandes,4-2-3-1,4-2-3-1,Peter Bankes,19,4,18.2,0,0,0,Manchester United,2023
+20-05-23,15:00,Matchweek 37,Sat,Away,W,1,0,Bournemouth,1.4,1,59,10240,Bruno Fernandes,4-2-3-1,4-2-3-1,Chris Kavanagh,20,5,18.7,0,0,0,Manchester United,2023
+28-05-23,16:30,Matchweek 38,Sun,Home,W,2,1,Fulham,2.9,1.8,53,73465,Harry Maguire,4-2-3-1,4-2-3-1,Robert Jones,21,8,20.7,1,0,0,Manchester United,2023
+19-08-23,17:30,Matchweek 2,Sat,Away,L,0,2,Tottenham,2.1,1.7,45,61910,Bruno Fernandes,4-2-3-1,4-2-3-1,Michael Oliver,22,6,15.6,1,0,0,Manchester United,2024
+16-09-23,15:00,Matchweek 5,Sat,Home,L,1,3,Brighton,1,1.7,44,73592,Bruno Fernandes,4-1-2-1-2,4-2-3-1,Jarred Gillett,14,4,18.6,1,0,0,Manchester United,2024
+29-10-23,15:30,Matchweek 10,Sun,Home,L,0,3,Manchester City,0.9,4,40,73502,Bruno Fernandes,4-2-3-1,4-2-3-1,Paul Tierney,7,3,15.2,0,0,0,Manchester United,2024
+04-11-23,12:30,Matchweek 11,Sat,Away,W,1,0,Fulham,0.7,1,55,24415,Bruno Fernandes,4-2-3-1,4-2-3-1,John Brooks,12,5,18.3,1,0,0,Manchester United,2024
+26-11-23,16:30,Matchweek 13,Sun,Away,W,3,0,Everton,2.2,2.4,49,39257,Bruno Fernandes,4-2-3-1,4-4-1-1,John Brooks,8,3,17.4,0,1,1,Manchester United,2024
+06-12-23,20:15,Matchweek 15,Wed,Home,W,2,1,Chelsea,4.1,1.5,45,73607,Bruno Fernandes,4-2-3-1,4-2-3-1,Chris Kavanagh,27,8,15.4,1,0,1,Manchester United,2024
+09-12-23,15:00,Matchweek 16,Sat,Home,L,0,3,Bournemouth,1.1,1.5,68,73427,Bruno Fernandes,4-2-3-1,4-2-3-1,Peter Bankes,20,3,15.4,0,0,0,Manchester United,2024
+23-12-23,12:30,Matchweek 18,Sat,Away,L,0,2,West Ham,1,1.2,65,64472,Bruno Fernandes,4-2-3-1,4-2-3-1,Simon Hooper,11,3,18.1,0,0,0,Manchester United,2024
+26-12-23,20:00,Matchweek 19,Tue,Home,W,3,2,Aston Villa,1.1,1.7,46,73574,Bruno Fernandes,4-2-3-1,4-2-3-1,Craig Pawson,13,7,18,1,0,0,Manchester United,2024
+30-12-23,17:30,Matchweek 20,Sat,Away,L,1,2,Nott'ham Forest,0.8,0.7,56,29529,Bruno Fernandes,4-2-3-1,4-2-3-1,Tim Robinson,10,5,17.5,0,0,0,Manchester United,2024
+04-02-24,14:00,Matchweek 23,Sun,Home,W,3,0,West Ham,0.7,1.4,51,73612,Bruno Fernandes,4-2-3-1,4-2-3-1,Andy Madley,12,5,20.4,0,0,0,Manchester United,2024
+11-02-24,16:30,Matchweek 24,Sun,Away,W,2,1,Aston Villa,1.8,2.4,44,42185,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,17,5,14.6,0,0,0,Manchester United,2024
+24-02-24,15:00,Matchweek 26,Sat,Home,L,1,2,Fulham,1.7,1.2,57,73487,Bruno Fernandes,4-2-3-1,4-2-3-1,Michael Oliver,21,8,17.3,0,0,0,Manchester United,2024
+03-03-24,15:30,Matchweek 27,Sun,Away,L,1,3,Manchester City,0.2,3.3,27,53514,Bruno Fernandes,4-2-4-0,3-2-4-1,Andy Madley,3,1,16.7,0,0,0,Manchester United,2024
+09-03-24,12:30,Matchweek 28,Sat,Home,W,2,0,Everton,2.7,1.6,51,73601,Bruno Fernandes,4-2-4-0,4-4-1-1,Simon Hooper,13,6,17.6,1,2,2,Manchester United,2024
+04-04-24,20:15,Matchweek 31,Thu,Away,L,3,4,Chelsea,1.5,3,43,39694,Bruno Fernandes,4-2-3-1,4-2-3-1,Jarred Gillett,19,5,16.8,0,0,0,Manchester United,2024
+13-04-24,17:30,Matchweek 33,Sat,Away,D,2,2,Bournemouth,1.2,1.6,57,11229,Bruno Fernandes,4-2-3-1,4-2-3-1,Tony Harrington,7,1,20.6,0,1,1,Manchester United,2024
+19-05-24,16:00,Matchweek 38,Sun,Away,W,2,0,Brighton,1.3,1.7,45,31662,Bruno Fernandes,4-2-2-2,4-2-3-1,Craig Pawson,11,4,17,0,0,0,Manchester United,2024
+16-08-24,20:00,Matchweek 1,Fri,Home,W,1,0,Fulham,2.4,0.4,55,73297,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,14,5,17.6,0,0,0,Manchester United,2025
+24-08-24,12:30,Matchweek 2,Sat,Away,L,1,2,Brighton,1.4,2.1,52,31537,Bruno Fernandes,4-2-3-1,4-2-3-1,Craig Pawson,11,3,16.3,0,0,0,Manchester United,2025
+01-09-24,16:00,Matchweek 3,Sun,Home,L,0,3,Liverpool,1.4,1.8,53,73738,Bruno Fernandes,4-2-3-1,4-2-3-1,Anthony Taylor,8,3,15.6,0,0,0,Manchester United,2025
+14-09-24,12:30,Matchweek 4,Sat,Away,W,3,0,Southampton,2.6,1.1,56,31144,Bruno Fernandes,4-2-3-1,4-2-3-1,Stuart Attwell,20,10,17.4,0,0,0,Manchester United,2025
+06-10-24,14:00,Matchweek 7,Sun,Away,D,0,0,Aston Villa,0.6,0.5,47,42682,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,10,4,21.5,1,0,0,Manchester United,2025
+19-10-24,15:00,Matchweek 8,Sat,Home,W,2,1,Brentford,1.3,0.9,50,73738,Bruno Fernandes,4-2-3-1,4-2-3-1,Samuel Barrott,23,11,18.7,0,0,0,Manchester United,2025
+27-10-24,14:00,Matchweek 9,Sun,Away,L,1,2,West Ham,2.3,2.8,58,62474,Bruno Fernandes,4-2-3-1,4-2-3-1,David Coote,18,5,18,1,0,0,Manchester United,2025
+03-11-24,16:30,Matchweek 10,Sun,Home,D,1,1,Chelsea,2,1.1,46,73813,Bruno Fernandes,4-2-3-1,4-2-3-1,Robert Jones,10,3,18.3,1,1,1,Manchester United,2025
+25-09-21,15:00,Matchweek 6,Sat,Away,D,1,1,Watford,1.9,0.9,47,20650,Federico Fernández,4-1-4-1,4-2-3-1,Jarred Gillett,20,6,17.9,1,0,0,Newcastle United,2022
+17-10-21,16:30,Matchweek 8,Sun,Home,L,2,3,Tottenham,0.4,1.7,36,52214,Jamaal Lascelles,4-1-4-1,4-2-3-1,Andre Marriner,7,1,17.4,0,0,0,Newcastle United,2022
+26-02-25,20:15,Matchweek 27,Wed,Away,L,0,2,Liverpool,0.2,1.7,39,60374,Bruno Guimarães,4-2-3-1,4-2-3-1,Stuart Attwell,3,0,19.3,1,0,0,Newcastle United,2025
+26-12-21,15:00,Matchweek 19,Sun,Home,L,0,5,Arsenal,0.1,2.5,36,26940,Ben Gibson,4-2-3-1,4-2-3-1,Graham Scott,4,2,17.9,0,0,0,Norwich City,2022
+12-01-22,19:45,Matchweek 18,Wed,Away,L,0,2,West Ham,0.3,2.5,38,59775,Grant Hanley,4-2-3-1,4-2-3-1,Simon Hooper,7,3,21.4,0,0,0,Norwich City,2022
+02-04-22,15:00,Matchweek 31,Sat,Away,D,0,0,Brighton,0.4,2.8,37,31245,Grant Hanley,4-1-2-1-2,3-4-1-2,Simon Hooper,6,0,17.8,0,0,0,Norwich City,2022
+30-04-22,15:00,Matchweek 35,Sat,Away,L,0,2,Aston Villa,0.5,1.8,55,40290,Grant Hanley,4-2-3-1,4-1-4-1,John Brooks,9,3,21.6,0,0,0,Norwich City,2022
+08-05-22,14:00,Matchweek 36,Sun,Home,L,0,4,West Ham,0.8,3,37,26428,Grant Hanley,4-2-3-1,4-2-3-1,Robert Jones,8,2,22.2,1,0,0,Norwich City,2022
+11-05-22,19:45,Matchweek 21,Wed,Away,L,0,3,Leicester City,1.1,2,35,38092,Grant Hanley,4-1-4-1,4-2-3-1,Simon Hooper,9,5,17,0,0,0,Norwich City,2022
+16-09-22,20:00,Matchweek 8,Fri,Home,L,2,3,Fulham,1.4,0.9,41,28654,Ryan Yates,3-4-1-2,4-2-3-1,Jarred Gillett,11,3,16.4,1,0,0,Nottingham Forest,2023
+03-10-22,20:00,Matchweek 9,Mon,Away,L,0,4,Leicester City,1.1,1.3,49,32202,Steve Cook,4-2-3-1,4-1-4-1,Robert Jones,10,3,15.7,0,0,0,Nottingham Forest,2023
+04-01-23,19:30,Matchweek 19,Wed,Away,W,1,0,Southampton,1.4,0.5,37,30150,Joe Worrall,4-3-1-2,3-1-4-2,Thomas Bramall,11,1,22.3,0,0,0,Nottingham Forest,2023
+14-01-23,15:00,Matchweek 20,Sat,Home,W,2,0,Leicester City,2.4,1,39,29301,Joe Worrall,4-3-1-2,4-2-3-1,Paul Tierney,15,5,19.3,2,0,0,Nottingham Forest,2023
+05-02-23,14:00,Matchweek 22,Sun,Home,W,1,0,Leeds United,0.4,0.9,30,29363,Remo Freuler,4-3-1-2,4-2-3-1,Robert Jones,6,2,18.9,0,0,0,Nottingham Forest,2023
+11-02-23,15:00,Matchweek 23,Sat,Away,L,0,2,Fulham,0.7,1.5,50,24244,Remo Freuler,4-2-3-1,4-2-3-1,Andy Madley,10,1,15,0,0,0,Nottingham Forest,2023
+18-02-23,15:00,Matchweek 24,Sat,Home,D,1,1,Manchester City,0.9,2.4,27,29365,Joe Worrall,4-3-2-1,3-2-4-1,Graham Scott,4,1,14.7,0,0,0,Nottingham Forest,2023
+01-04-23,15:00,Matchweek 29,Sat,Home,D,1,1,Wolves,1.3,0.5,29,29368,Remo Freuler,4-3-2-1,4-2-3-1,Chris Kavanagh,17,7,16.7,0,0,0,Nottingham Forest,2023
+04-04-23,19:45,Matchweek 7,Tue,Away,L,1,2,Leeds United,0.8,1.8,39,36740,Remo Freuler,4-3-2-1,4-2-3-1,Robert Jones,13,1,16.5,0,0,0,Nottingham Forest,2023
+16-04-23,16:30,Matchweek 31,Sun,Home,L,0,2,Manchester Utd,0.7,3.5,32,29435,Remo Freuler,3-4-1-2,4-2-3-1,Simon Hooper,6,0,16,0,0,0,Nottingham Forest,2023
+18-09-23,19:45,Matchweek 5,Mon,Home,D,1,1,Burnley,0.7,0.5,46,28958,Joe Worrall,4-2-3-1,4-2-3-1,Robert Jones,14,4,18.8,0,0,0,Nottingham Forest,2024
+25-11-23,15:00,Matchweek 13,Sat,Home,L,2,3,Brighton,1.9,1.3,47,29404,Morgan Gibbs-White,4-1-4-1,4-2-3-1,Anthony Taylor,17,4,14.7,0,1,1,Nottingham Forest,2024
+06-12-23,19:30,Matchweek 15,Wed,Away,L,0,5,Fulham,0.3,2.5,37,24105,Felipe,4-2-3-1,4-2-3-1,Joshua Smith,4,1,15.3,0,0,0,Nottingham Forest,2024
+23-12-23,15:00,Matchweek 18,Sat,Home,L,2,3,Bournemouth,1,1.6,34,29188,Ryan Yates,4-2-3-1,4-2-3-1,Robert Jones,11,4,14.5,0,0,0,Nottingham Forest,2024
+30-12-23,17:30,Matchweek 20,Sat,Home,W,2,1,Manchester Utd,0.7,0.8,44,29529,Ryan Yates,4-2-3-1,4-2-3-1,Tim Robinson,8,2,18.3,0,0,0,Nottingham Forest,2024
+04-02-24,14:00,Matchweek 23,Sun,Away,D,1,1,Bournemouth,0.5,1.3,55,11200,Ryan Yates,4-2-3-1,4-2-3-1,Rebecca Welch,8,6,19.9,0,0,0,Nottingham Forest,2024
+17-02-24,15:00,Matchweek 25,Sat,Home,W,2,0,West Ham,2.8,0.5,49,29490,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Thomas Bramall,19,8,16.5,0,0,0,Nottingham Forest,2024
+24-02-24,15:00,Matchweek 26,Sat,Away,L,2,4,Aston Villa,2.6,3.6,42,42131,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Samuel Barrott,10,3,16.4,0,0,0,Nottingham Forest,2024
+02-04-24,19:30,Matchweek 31,Tue,Home,W,3,1,Fulham,1.5,1.5,34,28997,Ryan Yates,4-2-3-1,4-2-3-1,Michael Oliver,16,4,18.5,0,0,0,Nottingham Forest,2024
+07-04-24,18:00,Matchweek 32,Sun,Away,L,1,3,Tottenham,1.5,1.5,37,61098,Ryan Yates,4-2-3-1,4-2-3-1,Simon Hooper,13,6,22.9,1,0,0,Nottingham Forest,2024
+13-04-24,15:00,Matchweek 33,Sat,Home,D,2,2,Wolves,1.9,1,46,29604,Ryan Yates,4-2-3-1,3-4-1-2,Craig Pawson,18,9,17,0,0,0,Nottingham Forest,2024
+21-04-24,13:30,Matchweek 34,Sun,Away,L,0,2,Everton,0.9,0.3,59,39239,Morgan Gibbs-White,4-2-3-1,4-1-4-1,Anthony Taylor,8,3,13.7,0,0,0,Nottingham Forest,2024
+17-08-24,15:00,Matchweek 1,Sat,Home,D,1,1,Bournemouth,1.3,1.2,53,29763,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Michael Oliver,14,8,19.2,0,0,0,Nottingham Forest,2025
+31-08-24,15:00,Matchweek 3,Sat,Home,D,1,1,Wolves,1,0.7,52,29918,Morgan Gibbs-White,4-2-3-1,4-4-1-1,Simon Hooper,16,5,14.6,1,0,0,Nottingham Forest,2025
+14-09-24,15:00,Matchweek 4,Sat,Away,W,1,0,Liverpool,0.4,0.9,32,60344,Ryan Yates,4-2-3-1,4-2-3-1,Michael Oliver,5,3,18.6,0,0,0,Nottingham Forest,2025
+22-09-24,14:00,Matchweek 5,Sun,Away,D,2,2,Brighton,1.4,1,30,31444,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Robert Jones,3,2,17.4,0,1,1,Nottingham Forest,2025
+06-10-24,14:00,Matchweek 7,Sun,Away,D,1,1,Chelsea,0.9,2.3,35,39501,Ryan Yates,4-2-3-1,4-2-3-1,Chris Kavanagh,16,9,20.2,2,0,0,Nottingham Forest,2025
+21-10-24,20:00,Matchweek 8,Mon,Home,W,1,0,Crystal Palace,1.7,1,51,29443,Ryan Yates,4-2-3-1,3-1-4-2,Tim Robinson,20,6,18,0,0,0,Nottingham Forest,2025
+25-10-24,20:00,Matchweek 9,Fri,Away,W,3,1,Leicester City,1.7,0.8,35,31879,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,20,5,21.6,1,0,0,Nottingham Forest,2025
+30-11-24,15:00,Matchweek 13,Sat,Home,W,1,0,Ipswich Town,1.6,0.6,45,30237,Ryan Yates,4-2-3-1,4-2-3-1,Tony Harrington,11,4,16.9,1,1,1,Nottingham Forest,2025
+04-12-24,19:30,Matchweek 14,Wed,Away,L,0,3,Manchester City,1,2.4,34,51764,Ryan Yates,4-2-3-1,4-2-3-1,Michael Oliver,12,3,16.6,0,0,0,Nottingham Forest,2025
+14-12-24,17:30,Matchweek 16,Sat,Home,W,2,1,Aston Villa,1.7,0.4,50,30117,Ryan Yates,4-2-3-1,4-2-3-1,Samuel Barrott,17,6,15.2,0,0,0,Nottingham Forest,2025
+26-12-24,15:00,Matchweek 18,Thu,Home,W,1,0,Tottenham,1.1,0.9,30,30200,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,10,3,15.5,0,0,0,Nottingham Forest,2025
+14-01-25,20:00,Matchweek 21,Tue,Home,D,1,1,Liverpool,0.3,2,30,30249,Ryan Yates,4-2-3-1,4-2-3-1,Chris Kavanagh,6,3,26.8,1,0,0,Nottingham Forest,2025
+19-01-25,14:00,Matchweek 22,Sun,Home,W,3,2,Southampton,1.8,0.9,45,30180,Morgan Gibbs-White,4-2-3-1,3-4-1-2,Anthony Taylor,14,4,16,1,0,0,Nottingham Forest,2025
+25-01-25,15:00,Matchweek 23,Sat,Away,L,0,5,Bournemouth,1,1.7,50,11228,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,18,4,18,2,0,0,Nottingham Forest,2025
+08-03-25,12:30,Matchweek 28,Sat,Home,W,1,0,Manchester City,0.7,0.9,31,30252,Morgan Gibbs-White,4-2-3-1,4-1-4-1,Chris Kavanagh,9,4,14.8,0,0,0,Nottingham Forest,2025
+15-03-25,15:00,Matchweek 29,Sat,Away,W,4,2,Ipswich Town,1.5,0.4,45,29878,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Michael Salisbury,11,6,18.2,0,0,0,Nottingham Forest,2025
+05-04-25,17:30,Matchweek 31,Sat,Away,L,1,2,Aston Villa,1.5,3,48,42743,Ryan Yates,3-4-1-2,4-2-3-1,Simon Hooper,19,3,19,0,0,0,Nottingham Forest,2025
+12-04-25,15:00,Matchweek 32,Sat,Home,L,0,1,Everton,0.5,1.4,43,30199,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Craig Pawson,10,5,21.4,0,0,0,Nottingham Forest,2025
+01-05-25,19:30,Matchweek 34,Thu,Home,L,0,2,Brentford,0.9,1.3,55,29040,Ryan Yates,4-2-3-1,4-2-3-1,Darren England,14,5,15.4,0,0,0,Nottingham Forest,2025
+11-05-25,14:15,Matchweek 36,Sun,Home,D,2,2,Leicester City,1.3,1.1,55,30245,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Tony Harrington,15,4,17.1,1,0,0,Nottingham Forest,2025
+18-05-25,14:15,Matchweek 37,Sun,Away,W,2,1,West Ham,1.9,1.1,40,62466,Morgan Gibbs-White,4-3-1-2,3-4-1-2,Samuel Barrott,10,5,14.9,0,0,0,Nottingham Forest,2025
+25-05-25,16:00,Matchweek 38,Sun,Home,L,0,1,Chelsea,1.2,1.1,52,30263,Morgan Gibbs-White,4-3-1-2,4-2-3-1,Anthony Taylor,10,2,14,1,0,0,Nottingham Forest,2025
+04-11-23,15:00,Matchweek 11,Sat,Home,W,2,1,Wolves,1,1.2,39,29454,Oliver Norwood,3-4-1-2,4-4-1-1,Robert Jones,10,1,27.6,1,1,1,Sheffield United,2024
+16-12-23,15:00,Matchweek 17,Sat,Away,L,0,2,Chelsea,0.4,3.1,22,39599,Anel Ahmedhodžić,4-1-4-1,4-2-3-1,Andy Madley,6,1,19.7,1,0,0,Sheffield United,2024
+21-01-24,14:00,Matchweek 21,Sun,Home,D,2,2,West Ham,2.5,2.3,57,29164,Anel Ahmedhodžić,4-1-4-1,4-4-1-1,Michael Salisbury,20,5,18.5,1,1,1,Sheffield United,2024
+18-02-24,14:00,Matchweek 25,Sun,Home,L,0,5,Brighton,0.6,2.9,21,29522,Anel Ahmedhodžić,3-5-1-1,4-2-3-1,Stuart Attwell,6,1,18.7,0,0,0,Sheffield United,2024
+11-09-21,15:00,Matchweek 4,Sat,Home,D,0,0,West Ham,0.7,0.7,42,30000,James Ward-Prowse,4-1-4-1,4-2-3-1,David Coote,11,2,14.2,0,0,0,Southampton,2022
+26-12-21,15:00,Matchweek 19,Sun,Away,W,3,2,West Ham,1.2,1.6,44,41027,James Ward-Prowse,4-1-4-1,4-2-3-1,Kevin Friend,10,5,22.8,0,1,1,Southampton,2022
+02-04-22,15:00,Matchweek 31,Sat,Away,D,1,1,Leeds United,1.4,1.2,44,36580,James Ward-Prowse,4-3-1-2,4-2-3-1,Anthony Taylor,14,5,16.4,1,0,0,Southampton,2022
+20-08-22,15:00,Matchweek 3,Sat,Away,W,2,1,Leicester City,0.9,0.3,38,30850,James Ward-Prowse,4-2-3-1,4-1-4-1,Michael Salisbury,9,3,15,0,0,0,Southampton,2023
+27-08-22,12:30,Matchweek 4,Sat,Home,L,0,1,Manchester Utd,1.4,1.1,49,31196,James Ward-Prowse,4-2-3-1,4-2-3-1,Andy Madley,17,4,13.8,0,0,0,Southampton,2023
+30-08-22,19:45,Matchweek 5,Tue,Home,W,2,1,Chelsea,1.1,1.1,33,31542,James Ward-Prowse,4-2-3-1,4-2-2-2,Michael Oliver,9,5,17.8,0,0,0,Southampton,2023
+16-09-22,20:00,Matchweek 8,Fri,Away,L,0,1,Aston Villa,0.3,1.5,47,40758,James Ward-Prowse,4-2-3-1,4-3-2-1,Tony Harrington,7,1,20.2,0,0,0,Southampton,2023
+26-12-22,15:00,Matchweek 17,Mon,Home,L,1,3,Brighton,1.9,0.6,34,31010,James Ward-Prowse,4-2-3-1,4-2-3-1,Robert Jones,13,3,16.1,1,0,1,Southampton,2023
+04-01-23,19:30,Matchweek 19,Wed,Home,L,0,1,Nott'ham Forest,0.5,1.4,63,30150,James Ward-Prowse,3-1-4-2,4-3-1-2,Thomas Bramall,8,0,14.5,1,0,0,Southampton,2023
+04-03-23,17:30,Matchweek 26,Sat,Home,W,1,0,Leicester City,1.4,1.9,35,30139,James Ward-Prowse,4-2-3-1,4-2-3-1,Robert Jones,10,4,23.6,1,0,1,Southampton,2023
+12-03-23,14:00,Matchweek 27,Sun,Away,D,0,0,Manchester Utd,1,0.8,53,73439,James Ward-Prowse,4-2-3-1,4-1-4-1,Anthony Taylor,17,4,21.2,2,0,0,Southampton,2023
+13-05-23,15:00,Matchweek 36,Sat,Home,L,0,2,Fulham,0.4,1.4,36,28978,James Ward-Prowse,4-2-3-1,4-2-3-1,Thomas Bramall,5,1,24.2,0,0,0,Southampton,2023
+21-05-23,14:00,Matchweek 37,Sun,Away,L,1,3,Brighton,0.6,2.5,37,31507,James Ward-Prowse,4-1-4-1,4-2-3-1,Paul Tierney,5,1,13.8,1,0,0,Southampton,2023
+14-09-24,12:30,Matchweek 4,Sat,Home,L,0,3,Manchester Utd,1.1,2.6,44,31144,Jack Stephens,4-2-3-1,4-2-3-1,Stuart Attwell,5,2,17.4,0,0,1,Southampton,2025
+21-09-24,15:00,Matchweek 5,Sat,Home,D,1,1,Ipswich Town,2.4,1.6,53,31117,Flynn Downes,4-2-3-1,4-2-3-1,Samuel Allison,11,3,13.7,0,0,0,Southampton,2025
+30-09-24,20:00,Matchweek 6,Mon,Away,L,1,3,Bournemouth,0.6,1.3,60,11243,Flynn Downes,4-2-3-1,4-2-3-1,Michael Oliver,9,3,18.4,0,0,0,Southampton,2025
+15-12-24,19:00,Matchweek 16,Sun,Home,L,0,5,Tottenham,0.8,2.3,42,31090,Adam Armstrong,4-3-1-2,4-2-3-1,Darren England,9,3,18.1,0,0,0,Southampton,2025
+22-12-24,14:00,Matchweek 17,Sun,Away,D,0,0,Fulham,0.3,0.9,43,26819,Jan Bednarek,3-4-1-2,4-2-3-1,Tim Robinson,5,1,20.1,1,0,0,Southampton,2025
+26-12-24,15:00,Matchweek 18,Thu,Home,L,0,1,West Ham,1.4,1.7,54,31059,Jan Bednarek,3-4-1-2,4-1-4-1,Lewis Smith,18,5,12.8,0,0,0,Southampton,2025
+19-01-25,14:00,Matchweek 22,Sun,Away,L,2,3,Nott'ham Forest,0.9,1.8,55,30180,Jan Bednarek,3-4-1-2,4-2-3-1,Anthony Taylor,10,3,13.6,0,0,0,Southampton,2025
+15-02-25,15:00,Matchweek 25,Sat,Home,L,1,3,Bournemouth,0.8,1.2,44,31037,Jan Bednarek,3-4-1-2,4-2-3-1,Jarred Gillett,11,4,19.3,0,0,0,Southampton,2025
+17-10-21,16:30,Matchweek 8,Sun,Away,W,3,2,Newcastle Utd,1.7,0.4,64,52214,Hugo Lloris,4-2-3-1,4-1-4-1,Andre Marriner,14,4,17.9,1,0,0,Tottenham Hotspur,2022
+24-10-21,14:00,Matchweek 9,Sun,Away,L,0,1,West Ham,0.7,1.3,62,59924,Hugo Lloris,4-2-3-1,4-2-3-1,Paul Tierney,7,4,17.8,0,0,0,Tottenham Hotspur,2022
+19-08-23,17:30,Matchweek 2,Sat,Home,W,2,0,Manchester Utd,1.7,2.1,55,61910,Son Heung-min,4-2-3-1,4-2-3-1,Michael Oliver,17,6,13.8,0,0,0,Tottenham Hotspur,2024
+26-08-23,12:30,Matchweek 3,Sat,Away,W,2,0,Bournemouth,2.1,0.7,56,10567,Son Heung-min,4-2-3-1,4-2-3-1,Tim Robinson,17,6,16.6,1,0,0,Tottenham Hotspur,2024
+23-10-23,20:00,Matchweek 9,Mon,Home,W,2,0,Fulham,1.5,1,55,61286,Son Heung-min,4-2-3-1,4-2-3-1,Anthony Taylor,15,5,17.2,0,0,0,Tottenham Hotspur,2024
+27-10-23,20:00,Matchweek 10,Fri,Away,W,2,1,Crystal Palace,1.1,0.6,75,25074,Son Heung-min,4-2-3-1,4-2-3-1,Andy Madley,10,1,19.5,1,0,0,Tottenham Hotspur,2024
+06-11-23,20:00,Matchweek 11,Mon,Home,L,1,4,Chelsea,0.9,4.1,40,61726,Son Heung-min,4-2-3-1,4-2-3-1,Michael Oliver,8,5,23.5,1,0,0,Tottenham Hotspur,2024
+03-12-23,16:30,Matchweek 14,Sun,Away,D,3,3,Manchester City,0.5,2.6,45,53473,Son Heung-min,4-2-3-1,3-2-4-1,Simon Hooper,8,4,20.7,0,0,0,Tottenham Hotspur,2024
+23-12-23,15:00,Matchweek 18,Sat,Home,W,2,1,Everton,1.5,1.8,61,61808,Son Heung-min,4-2-3-1,4-2-3-1,Stuart Attwell,13,6,15.1,0,0,0,Tottenham Hotspur,2024
+28-12-23,19:30,Matchweek 19,Thu,Away,L,2,4,Brighton,2.3,3.2,55,31675,Son Heung-min,4-2-3-1,4-1-2-1-2,Jarred Gillett,19,3,15.2,1,0,0,Tottenham Hotspur,2024
+03-02-24,12:30,Matchweek 23,Sat,Away,D,2,2,Everton,1,2.6,57,39321,Cristian Romero,4-2-3-1,4-4-1-1,Michael Oliver,9,6,17.8,0,0,0,Tottenham Hotspur,2024
+10-02-24,15:00,Matchweek 24,Sat,Home,W,2,1,Brighton,1.6,1.2,52,61445,Cristian Romero,4-2-3-1,4-2-3-1,Samuel Barrott,16,6,17.1,1,0,0,Tottenham Hotspur,2024
+16-03-24,17:30,Matchweek 29,Sat,Away,L,0,3,Fulham,2.4,2.6,57,24410,Son Heung-min,4-2-3-1,4-2-3-1,Robert Jones,14,5,14,0,0,0,Tottenham Hotspur,2024
+07-04-24,18:00,Matchweek 32,Sun,Home,W,3,1,Nott'ham Forest,1.5,1.5,63,61098,Son Heung-min,4-2-3-1,4-2-3-1,Simon Hooper,17,7,20.2,1,0,0,Tottenham Hotspur,2024
+02-05-24,19:30,Matchweek 26,Thu,Away,L,0,2,Chelsea,1.6,2.2,63,39086,Son Heung-min,4-2-3-1,4-2-3-1,Robert Jones,19,3,16.9,0,0,0,Tottenham Hotspur,2024
+14-05-24,20:00,Matchweek 34,Tue,Home,L,0,2,Manchester City,1.7,2.4,53,61065,Son Heung-min,4-3-1-2,4-2-3-1,Chris Kavanagh,10,5,15,0,0,0,Tottenham Hotspur,2024
+15-12-24,19:00,Matchweek 16,Sun,Away,W,5,0,Southampton,2.3,0.8,58,31090,Son Heung-min,4-2-3-1,4-3-1-2,Darren England,18,9,13.1,0,0,0,Tottenham Hotspur,2025
+22-12-24,16:30,Matchweek 17,Sun,Home,L,3,6,Liverpool,1.3,5.6,52,61439,Son Heung-min,4-2-3-1,4-2-3-1,Samuel Barrott,9,5,17.1,0,0,0,Tottenham Hotspur,2025
+26-12-24,15:00,Matchweek 18,Thu,Away,L,0,1,Nott'ham Forest,0.9,1.1,70,30200,Son Heung-min,4-2-3-1,4-2-3-1,Craig Pawson,13,4,20,1,0,0,Tottenham Hotspur,2025
+02-02-25,14:00,Matchweek 24,Sun,Away,W,2,0,Brentford,0.8,2.1,46,17154,Son Heung-min,4-2-3-1,4-2-3-1,Jarred Gillett,13,2,18.8,0,0,0,Tottenham Hotspur,2025
+16-05-25,19:30,Matchweek 37,Fri,Away,L,0,2,Aston Villa,0.5,1.4,33,42239,Son Heung-min,4-2-3-1,4-2-3-1,Peter Bankes,3,1,17,1,0,0,Tottenham Hotspur,2025
+14-08-21,15:00,Matchweek 1,Sat,Home,W,3,2,Aston Villa,1.2,1.2,38,20051,Tom Cleverley,4-1-4-1,4-2-3-1,Mike Dean,13,7,17.9,0,0,0,Watford,2022
+21-08-21,17:30,Matchweek 2,Sat,Away,L,0,2,Brighton,0.5,1.3,44,29485,Tom Cleverley,4-1-4-1,4-4-1-1,Anthony Taylor,10,1,19.3,0,0,0,Watford,2022
+25-09-21,15:00,Matchweek 6,Sat,Home,D,1,1,Newcastle Utd,0.9,1.9,53,20650,Tom Cleverley,4-2-3-1,4-1-4-1,Jarred Gillett,15,4,21.2,1,0,0,Watford,2022
+02-10-21,15:00,Matchweek 7,Sat,Away,L,0,1,Leeds United,0.2,1.3,34,36261,Ben Foster,4-2-3-1,4-1-4-1,Simon Hooper,5,1,19.4,0,0,0,Watford,2022
+23-10-21,15:00,Matchweek 9,Sat,Away,W,5,2,Everton,3.7,1.5,51,38834,Moussa Sissoko,4-1-4-1,4-4-1-1,Graham Scott,20,8,19.2,0,0,0,Watford,2022
+07-11-21,14:00,Matchweek 11,Sun,Away,L,0,1,Arsenal,0.5,1.6,40,59833,Moussa Sissoko,4-1-4-1,4-4-1-1,Kevin Friend,7,1,19.7,0,0,0,Watford,2022
+20-11-21,15:00,Matchweek 12,Sat,Home,W,4,1,Manchester Utd,2.7,1.4,39,21087,Moussa Sissoko,4-1-4-1,4-2-3-1,Jonathan Moss,19,6,15.9,2,0,1,Watford,2022
+28-11-21,14:00,Matchweek 13,Sun,Away,L,2,4,Leicester City,2.8,2.1,44,32020,Moussa Sissoko,4-1-4-1,4-2-3-1,Andy Madley,16,4,16.4,1,1,1,Watford,2022
+28-12-21,15:00,Matchweek 20,Tue,Home,L,1,4,West Ham,1.6,3.6,43,20073,Moussa Sissoko,4-1-4-1,4-2-3-1,Darren England,14,5,15.2,0,0,0,Watford,2022
+23-08-21,20:00,Matchweek 2,Mon,Home,W,4,1,Leicester City,2.3,0.6,52,59901,Declan Rice,4-2-3-1,4-2-3-1,Michael Oliver,19,7,13.9,0,0,0,West Ham United,2022
+11-09-21,15:00,Matchweek 4,Sat,Away,D,0,0,Southampton,0.7,0.7,58,30000,Declan Rice,4-2-3-1,4-1-4-1,David Coote,13,3,20,1,0,0,West Ham United,2022
+25-09-21,15:00,Matchweek 6,Sat,Away,W,2,1,Leeds United,1.6,1.2,47,36417,Declan Rice,4-2-3-1,4-1-4-1,Kevin Friend,20,6,18.2,2,0,0,West Ham United,2022
+17-10-21,14:00,Matchweek 8,Sun,Away,W,1,0,Everton,1.2,0.9,61,39132,Declan Rice,4-2-3-1,4-4-1-1,Stuart Attwell,16,4,16.5,0,0,0,West Ham United,2022
+24-10-21,14:00,Matchweek 9,Sun,Home,W,1,0,Tottenham,1.3,0.7,38,59924,Declan Rice,4-2-3-1,4-2-3-1,Paul Tierney,13,4,14.8,0,0,0,West Ham United,2022
+01-12-21,19:30,Matchweek 14,Wed,Home,D,1,1,Brighton,1.3,1.3,35,59626,Declan Rice,4-2-3-1,4-2-3-1,Chris Kavanagh,14,5,22.6,0,0,0,West Ham United,2022
+15-12-21,20:00,Matchweek 17,Wed,Away,L,0,2,Arsenal,0.4,2.8,45,59777,Declan Rice,4-2-3-1,4-4-1-1,Anthony Taylor,7,1,22.3,1,0,0,West Ham United,2022
+26-12-21,15:00,Matchweek 19,Sun,Home,L,2,3,Southampton,1.6,1.2,56,41027,Declan Rice,4-2-3-1,4-1-4-1,Kevin Friend,11,4,17.2,0,0,0,West Ham United,2022
+28-12-21,15:00,Matchweek 20,Tue,Away,W,4,1,Watford,3.6,1.6,57,20073,Mark Noble,4-2-3-1,4-1-4-1,Darren England,12,5,16,0,1,1,West Ham United,2022
+12-01-22,19:45,Matchweek 18,Wed,Home,W,2,0,Norwich City,2.5,0.3,62,59775,Declan Rice,4-2-3-1,4-2-3-1,Simon Hooper,13,5,15.1,0,0,0,West Ham United,2022
+16-01-22,14:00,Matchweek 22,Sun,Home,L,2,3,Leeds United,2.4,2.2,48,59951,Declan Rice,4-2-3-1,4-1-4-1,Mike Dean,15,5,12.6,0,0,0,West Ham United,2022
+22-01-22,15:00,Matchweek 23,Sat,Away,L,0,1,Manchester Utd,0.3,1.9,43,73130,Declan Rice,4-2-3-1,4-2-3-1,Jonathan Moss,6,1,17.9,0,0,0,West Ham United,2022
+13-03-22,14:00,Matchweek 29,Sun,Home,W,2,1,Aston Villa,1.2,1.1,47,59957,Declan Rice,4-2-3-1,4-1-2-1-2,Jarred Gillett,11,4,16.3,0,0,0,West Ham United,2022
+01-05-22,16:30,Matchweek 35,Sun,Home,L,1,2,Arsenal,0.5,0.9,57,59959,Mark Noble,4-2-3-1,4-2-3-1,Mike Dean,8,3,14,0,0,0,West Ham United,2022
+08-05-22,14:00,Matchweek 36,Sun,Away,W,4,0,Norwich City,3,0.8,63,26428,Declan Rice,4-2-3-1,4-2-3-1,Robert Jones,12,4,14.4,0,1,1,West Ham United,2022
+22-05-22,16:00,Matchweek 38,Sun,Away,L,1,3,Brighton,0.2,1.6,50,31604,Declan Rice,4-2-3-1,4-3-2-1,Kevin Friend,7,2,22,0,0,0,West Ham United,2022
+21-08-22,14:00,Matchweek 3,Sun,Home,L,0,2,Brighton,0.8,1.7,50,62449,Declan Rice,4-2-3-1,3-5-1-1,Anthony Taylor,13,3,16.5,0,0,0,West Ham United,2023
+03-09-22,15:00,Matchweek 6,Sat,Away,L,1,2,Chelsea,1.1,0.9,33,39923,Declan Rice,3-4-1-2,3-1-4-2,Andy Madley,6,3,15.9,0,0,0,West Ham United,2023
+09-10-22,14:00,Matchweek 10,Sun,Home,W,3,1,Fulham,2.4,0.7,50,62407,Declan Rice,4-2-3-1,4-2-3-1,Chris Kavanagh,16,7,16.4,0,1,1,West Ham United,2023
+24-10-22,20:00,Matchweek 13,Mon,Home,W,2,0,Bournemouth,1.9,0.4,55,62447,Declan Rice,4-2-3-1,4-2-3-1,David Coote,19,3,21.1,1,1,1,West Ham United,2023
+30-10-22,16:15,Matchweek 14,Sun,Away,L,0,1,Manchester Utd,1.1,1.2,47,73682,Declan Rice,4-2-3-1,4-2-3-1,Chris Kavanagh,13,4,22.3,0,0,0,West Ham United,2023
+12-11-22,15:00,Matchweek 16,Sat,Home,L,0,2,Leicester City,1.4,1.8,54,62459,Declan Rice,4-2-3-1,4-1-4-1,Jarred Gillett,18,6,16.4,0,0,0,West Ham United,2023
+04-03-23,15:00,Matchweek 26,Sat,Away,L,0,4,Brighton,0.3,3.5,35,31523,Declan Rice,4-2-3-1,4-2-3-1,Stuart Attwell,3,2,12.1,0,0,0,West Ham United,2023
+12-03-23,14:00,Matchweek 27,Sun,Home,D,1,1,Aston Villa,2.1,1.5,41,62472,Declan Rice,4-1-4-1,4-2-3-1,Chris Kavanagh,16,4,16.7,0,1,1,West Ham United,2023
+03-05-23,20:00,Matchweek 28,Wed,Away,L,0,3,Manchester City,0.4,2.3,31,53305,Aaron Cresswell,4-2-3-1,3-2-4-1,John Brooks,6,2,24.2,0,0,0,West Ham United,2023
+07-05-23,19:00,Matchweek 35,Sun,Home,W,1,0,Manchester Utd,1.3,1.2,35,62477,Declan Rice,4-2-3-1,4-2-3-1,Peter Bankes,15,4,15.5,0,0,0,West Ham United,2023
+28-05-23,16:30,Matchweek 38,Sun,Away,L,1,2,Leicester City,1.4,1.4,52,32183,Declan Rice,4-2-3-1,4-2-3-1,Simon Hooper,16,3,16.7,0,0,0,West Ham United,2023
+12-08-23,15:00,Matchweek 1,Sat,Away,D,1,1,Bournemouth,1.1,1.3,38,11245,Kurt Zouma,4-2-3-1,4-2-3-1,Peter Bankes,16,2,16.1,0,0,0,West Ham United,2024
+26-08-23,17:30,Matchweek 3,Sat,Away,W,3,1,Brighton,3,1.5,22,31508,Kurt Zouma,4-1-4-1,4-2-3-1,Anthony Taylor,12,7,12.3,0,0,0,West Ham United,2024
+16-09-23,15:00,Matchweek 5,Sat,Home,L,1,3,Manchester City,0.9,3.6,32,62475,Kurt Zouma,4-2-3-1,4-2-3-1,Andy Madley,6,3,12.1,0,0,0,West Ham United,2024
+29-10-23,13:00,Matchweek 10,Sun,Home,L,0,1,Everton,0.7,0.8,64,62469,Kurt Zouma,4-2-3-1,4-4-1-1,Stuart Attwell,12,2,17.3,0,0,0,West Ham United,2024
+10-12-23,14:00,Matchweek 16,Sun,Away,L,0,5,Fulham,1.3,2.3,37,23988,Kurt Zouma,4-4-1-1,4-2-3-1,Paul Tierney,9,5,19.2,1,0,0,West Ham United,2024
+23-12-23,12:30,Matchweek 18,Sat,Home,W,2,0,Manchester Utd,1.2,1,35,64472,Kurt Zouma,4-2-3-1,4-2-3-1,Simon Hooper,12,5,13.8,0,0,0,West Ham United,2024
+02-01-24,19:30,Matchweek 20,Tue,Home,D,0,0,Brighton,0.7,2.3,32,62462,Angelo Ogbonna,4-2-3-1,4-3-1-2,Samuel Barrott,6,2,16,0,0,0,West Ham United,2024
+21-01-24,14:00,Matchweek 21,Sun,Away,D,2,2,Sheffield Utd,2.3,2.5,43,29164,Kurt Zouma,4-4-1-1,4-1-4-1,Michael Salisbury,15,4,14.9,0,1,1,West Ham United,2024
+01-02-24,19:30,Matchweek 22,Thu,Home,D,1,1,Bournemouth,1.4,1.2,48,62478,Kurt Zouma,4-3-2-1,4-2-3-1,Tim Robinson,8,2,17.1,0,1,1,West Ham United,2024
+04-02-24,14:00,Matchweek 23,Sun,Away,L,0,3,Manchester Utd,1.4,0.7,49,73612,Kurt Zouma,4-2-3-1,4-2-3-1,Andy Madley,22,3,18.9,1,0,0,West Ham United,2024
+17-02-24,15:00,Matchweek 25,Sat,Away,L,0,2,Nott'ham Forest,0.5,2.8,51,29490,Kurt Zouma,4-2-3-1,4-2-3-1,Thomas Bramall,10,3,18.9,1,0,0,West Ham United,2024
+02-03-24,15:00,Matchweek 27,Sat,Away,W,3,1,Everton,1.9,2.7,45,39262,Kurt Zouma,4-2-3-1,4-4-1-1,Craig Pawson,12,5,14.2,0,0,0,West Ham United,2024
+14-04-24,14:00,Matchweek 33,Sun,Home,L,0,2,Fulham,0.9,3.2,58,62459,Łukasz Fabiański,4-2-3-1,4-2-3-1,Stuart Attwell,15,4,16.2,0,0,0,West Ham United,2024
+05-05-24,14:00,Matchweek 36,Sun,Away,L,0,5,Chelsea,0.9,4.1,31,39295,Kurt Zouma,4-2-3-1,4-2-3-1,Andy Madley,13,2,17.6,2,0,0,West Ham United,2024
+17-08-24,17:30,Matchweek 1,Sat,Home,L,1,2,Aston Villa,2.3,2,52,62463,Jarrod Bowen,4-1-4-1,4-2-3-1,Tony Harrington,13,2,13.6,0,1,1,West Ham United,2025
+31-08-24,17:30,Matchweek 3,Sat,Home,L,1,3,Manchester City,0.7,3,33,62469,Jarrod Bowen,4-2-3-1,3-2-4-1,Michael Oliver,10,2,16.9,0,0,0,West Ham United,2025
+14-09-24,15:00,Matchweek 4,Sat,Away,D,1,1,Fulham,0.8,1.5,46,26528,Jarrod Bowen,4-2-3-1,4-2-3-1,Tim Robinson,11,3,18,0,0,0,West Ham United,2025
+05-10-24,15:00,Matchweek 7,Sat,Home,W,4,1,Ipswich Town,3.6,0.6,52,62467,Jarrod Bowen,4-1-4-1,4-2-3-1,Anthony Taylor,23,12,16.4,1,0,0,West Ham United,2025
+27-10-24,14:00,Matchweek 9,Sun,Home,W,2,1,Manchester Utd,2.8,2.3,42,62474,Jarrod Bowen,4-2-3-1,4-2-3-1,David Coote,11,2,12.3,0,1,1,West Ham United,2025
+09-11-24,15:00,Matchweek 11,Sat,Home,D,0,0,Everton,0.8,1.1,49,62463,Jarrod Bowen,4-1-4-1,4-2-3-1,Stuart Attwell,11,6,17,0,0,0,West Ham United,2025
+03-12-24,20:15,Matchweek 14,Tue,Away,L,1,3,Leicester City,3,1.7,61,30947,Jarrod Bowen,4-2-3-1,4-2-3-1,Joshua Smith,31,8,14.7,0,0,0,West Ham United,2025
+16-12-24,20:00,Matchweek 16,Mon,Away,D,1,1,Bournemouth,2.1,1.9,48,11204,Jarrod Bowen,4-1-4-1,4-2-3-1,Chris Kavanagh,15,2,15.2,0,1,1,West Ham United,2025
+21-12-24,15:00,Matchweek 17,Sat,Home,D,1,1,Brighton,1.2,0.9,47,62460,Jarrod Bowen,4-1-4-1,4-2-3-1,Robert Jones,11,4,13.7,0,0,0,West Ham United,2025
+26-12-24,15:00,Matchweek 18,Thu,Away,W,1,0,Southampton,1.7,1.4,46,31059,Jarrod Bowen,4-1-4-1,3-4-1-2,Lewis Smith,16,2,15.3,1,0,0,West Ham United,2025
+29-12-24,17:15,Matchweek 19,Sun,Home,L,0,5,Liverpool,0.4,3.1,46,62476,Jarrod Bowen,4-2-3-1,4-2-3-1,Anthony Taylor,7,0,17.5,0,0,0,West Ham United,2025
+04-01-25,15:00,Matchweek 20,Sat,Away,L,1,4,Manchester City,1.4,1.9,44,52737,Tomáš Souček,4-2-3-1,4-1-4-1,Michael Salisbury,17,4,15.3,1,0,0,West Ham United,2025
+14-01-25,19:30,Matchweek 21,Tue,Home,W,3,2,Fulham,1,1.7,44,62456,Tomáš Souček,4-2-3-1,4-2-3-1,Craig Pawson,4,3,14.6,0,0,0,West Ham United,2025
+15-02-25,15:00,Matchweek 25,Sat,Home,L,0,1,Brentford,0.8,1.6,58,62415,Jarrod Bowen,4-2-3-1,4-2-3-1,Darren England,13,3,20.5,2,0,0,West Ham United,2025
+05-04-25,15:00,Matchweek 31,Sat,Home,D,2,2,Bournemouth,0.7,2.1,56,62459,Jarrod Bowen,4-2-3-1,4-2-3-1,Tim Robinson,9,3,16.4,1,0,0,West Ham United,2025
+18-05-25,14:15,Matchweek 37,Sun,Home,L,1,2,Nott'ham Forest,1.1,1.9,60,62466,Jarrod Bowen,3-4-1-2,4-3-1-2,Samuel Barrott,16,5,15.5,0,0,0,West Ham United,2025
+25-05-25,16:00,Matchweek 38,Sun,Away,W,3,1,Ipswich Town,1.1,0.7,58,29771,Jarrod Bowen,3-1-4-2,4-2-3-1,Tim Robinson,10,6,17.3,0,0,0,West Ham United,2025
+06-08-22,15:00,Matchweek 1,Sat,Away,L,1,2,Leeds United,1.3,0.8,60,36347,Rúben Neves,4-2-3-1,4-2-3-1,Robert Jones,15,6,18.9,0,0,0,Wolverhampton Wanderers,2023
+13-08-22,15:00,Matchweek 2,Sat,Home,D,0,0,Fulham,0.9,1.5,59,31178,Rúben Neves,4-2-3-1,4-2-3-1,John Brooks,7,1,18.7,1,0,0,Wolverhampton Wanderers,2023
+08-10-22,15:00,Matchweek 10,Sat,Away,L,0,3,Chelsea,1.1,1.9,43,39940,João Moutinho,4-2-3-1,4-2-3-1,Simon Hooper,8,2,14.5,1,0,0,Wolverhampton Wanderers,2023
+23-10-22,14:00,Matchweek 13,Sun,Home,L,0,4,Leicester City,2.1,0.9,60,31425,Rúben Neves,4-2-3-1,4-1-4-1,Michael Oliver,21,5,15.7,1,0,0,Wolverhampton Wanderers,2023
+31-12-22,12:30,Matchweek 18,Sat,Home,L,0,1,Manchester Utd,0.7,2,46,31658,Rúben Neves,4-2-3-1,4-2-3-1,Robert Jones,10,3,17.3,2,0,0,Wolverhampton Wanderers,2023
+18-02-23,15:00,Matchweek 24,Sat,Home,L,0,1,Bournemouth,1.3,1.1,68,31222,Rúben Neves,4-2-3-1,4-2-3-1,Michael Salisbury,15,4,13.3,0,0,0,Wolverhampton Wanderers,2023
+01-04-23,15:00,Matchweek 29,Sat,Away,D,1,1,Nott'ham Forest,0.5,1.3,71,29368,Rúben Neves,4-2-3-1,4-3-2-1,Chris Kavanagh,8,1,17.2,0,0,0,Wolverhampton Wanderers,2023
+19-08-23,15:00,Matchweek 2,Sat,Home,L,1,4,Brighton,2.1,2.2,47,31317,Max Kilman,4-4-1-1,4-2-3-1,Andy Madley,16,5,16.1,0,0,0,Wolverhampton Wanderers,2024
+26-08-23,15:00,Matchweek 3,Sat,Away,W,1,0,Everton,1.1,1.3,53,38851,Max Kilman,4-4-1-1,4-1-4-1,Craig Pawson,11,2,17.8,1,0,0,Wolverhampton Wanderers,2024
+04-11-23,15:00,Matchweek 11,Sat,Away,L,1,2,Sheffield Utd,1.2,1,61,29454,Max Kilman,4-4-1-1,3-4-1-2,Robert Jones,10,3,17.5,1,0,0,Wolverhampton Wanderers,2024
+09-03-24,15:00,Matchweek 28,Sat,Home,W,2,1,Fulham,0.8,2.6,48,30860,Max Kilman,4-2-3-1,4-2-3-1,Tony Harrington,8,3,16.3,0,0,0,Wolverhampton Wanderers,2024
+13-04-24,15:00,Matchweek 33,Sat,Away,D,2,2,Nott'ham Forest,1,1.9,54,29604,Max Kilman,3-4-1-2,4-2-3-1,Craig Pawson,11,3,16.1,0,0,0,Wolverhampton Wanderers,2024
+24-04-24,19:45,Matchweek 29,Wed,Home,L,0,1,Bournemouth,0.5,1.9,63,25541,Max Kilman,4-1-4-1,4-2-3-1,Stuart Attwell,15,4,20.1,0,0,0,Wolverhampton Wanderers,2024
+25-08-24,14:00,Matchweek 2,Sun,Home,L,2,6,Chelsea,1.9,1.6,40,31235,Mario Lemina,4-2-3-1,4-2-3-1,Darren England,12,4,19.1,1,0,0,Wolverhampton Wanderers,2025
+31-08-24,15:00,Matchweek 3,Sat,Away,D,1,1,Nott'ham Forest,0.7,1,48,29918,Mario Lemina,4-4-1-1,4-2-3-1,Simon Hooper,11,2,20.7,0,0,0,Wolverhampton Wanderers,2025
+21-09-24,15:00,Matchweek 5,Sat,Away,L,1,3,Aston Villa,0.5,1.7,47,39978,Mario Lemina,4-1-4-1,4-2-3-1,Tim Robinson,10,4,14.9,0,0,0,Wolverhampton Wanderers,2025
+28-09-24,17:30,Matchweek 6,Sat,Home,L,1,2,Liverpool,0.6,2.5,45,31413,Mario Lemina,4-1-4-1,4-2-3-1,Anthony Taylor,8,3,22.9,0,0,0,Wolverhampton Wanderers,2025
+05-10-24,15:00,Matchweek 7,Sat,Away,L,3,5,Brentford,1,4.2,56,16960,Mario Lemina,4-1-4-1,4-2-3-1,Andy Madley,17,6,20.9,0,0,0,Wolverhampton Wanderers,2025
+30-11-24,15:00,Matchweek 13,Sat,Home,L,2,4,Bournemouth,0.5,3.3,60,26685,Mario Lemina,4-2-3-1,4-2-3-1,Peter Bankes,10,3,19.9,1,0,0,Wolverhampton Wanderers,2025
